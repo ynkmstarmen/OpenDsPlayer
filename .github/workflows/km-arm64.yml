@@ -75,6 +75,20 @@ jobs:
           cp ~/.android/debug.keystore "$xdg/.android/debug.keystore"
           if [ -n "$ANDROID_USER_HOME" ]; then mkdir -p "$ANDROID_USER_HOME"; cp ~/.android/debug.keystore "$ANDROID_USER_HOME/"; fi
 
+      - name: Maven Central 镜像（runner 出口常被 Central 429 限流；Google 镜像排在前面）
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cat > ~/.gradle/init.d/km-mirror.gradle <<'G'
+          def km = 'https://maven-central.storage-download.googleapis.com/maven2/'
+          beforeSettings { s ->
+              s.pluginManagement.repositories { maven { url km } }
+          }
+          allprojects {
+              buildscript.repositories { maven { url km } }
+              repositories { maven { url km } }
+          }
+          G
+
       - name: 放开 Gradle 离线开关（仅 CI 工作区）
         run: sed -i 's/^org.gradle.offline=true/org.gradle.offline=false/' android/gradle.properties
 

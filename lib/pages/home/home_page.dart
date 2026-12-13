@@ -156,7 +156,7 @@ class _HomePageState extends State<HomePage> {
         // km fork：顶部自检状态条
         child: Column(children: [
           const KmStatusBar(),
-          Expanded(child:
+          Expanded(
         // 只读 error：错误时整页重试合理；loading 的响应域已下沉到网格
         // sliver 与进度条位（分类栏/轮播区不再随之重建闪烁，对齐点播页）
         child: Obx(() {
