@@ -5,6 +5,7 @@ import 'dart:async' show unawaited;
 import 'package:ds_player/utils/json_utils.dart';
 
 import 'package:ds_player/http/init.dart' show T4Request;
+import 'package:ds_player/km/km_hooks.dart'; // km fork
 import 'package:ds_player/models/common/custom_tab.dart';
 import 'package:ds_player/models/t4/t4.dart';
 import 'package:ds_player/services/log/audit_log.dart';
@@ -230,10 +231,13 @@ class SiteController extends GetxController {
     // 启动时后台静默刷新当前 profile（不阻塞 UI，失败静默）
     // 错峰（PERF B2-4）：网络拉取 + 三重 JSON 往返是首帧后最重的活，
     // 延迟 1.5s 避开首屏图片解码高峰（冷启动后 1-2s 滑动掉帧的主源）
-    Future<void>.delayed(
-      const Duration(milliseconds: 1500),
-      silentRefreshActive,
-    );
+    // km fork：启动刷新改由 KmSelfCheck 调度（否则同一份配置拉两遍）
+    if (!KmHooks.selfCheckOwnsStartupRefresh) {
+      Future<void>.delayed(
+        const Duration(milliseconds: 1500),
+        silentRefreshActive,
+      );
+    }
     // sdcard 五路本地源扫描入库（py 未授权/非 Android 静默跳过，§6.5；
     // qjs QJS-PLUGIN-DESIGN §6.2；dr2 DR2-OPT-DESIGN W10；dr3 APK接入指南
     // §5.3；web WEB-SOURCE-DESIGN §3.2）。批量窗口（PERF B2 余项）：
@@ -1023,19 +1027,31 @@ class SiteController extends GetxController {
     return ok ? profiles.firstWhereOrNull((p) => p.id == profile.id) : null;
   }
 
+  /// km fork 钩子：只登记 profile（不拉取），已存在则原样返回
+  SourceProfile kmEnsureProfile(String url, String name) {
+    final existing = profiles.firstWhereOrNull((p) => p.url == url);
+    if (existing != null) return existing;
+    final created = _createProfile(url).copyWith(name: name);
+    profiles.add(created);
+    _persistProfiles();
+    return created;
+  }
+
   /// 刷新 profile：重新 GET → 覆盖 profileSites → 若为 active 则重建。
   /// [timeout] 拉取超时（null = 不额外限时，走 dio 自身配置）
   Future<bool> refreshProfile(String id, {Duration? timeout}) async {
     final profile = profiles.firstWhereOrNull((p) => p.id == id);
     if (profile == null || profile.url.isEmpty) return false;
     try {
-      var respFuture = T4Request.get(profile.url);
+      // km fork：fetchConfig 多认 km-asset://；convert 展开 TVBox 多仓索引
+      var respFuture = KmHooks.fetchConfig(profile.url);
       if (timeout != null) respFuture = respFuture.timeout(timeout);
-      final data = configMapOf(await respFuture);
-      if (data == null) {
+      final raw = configMapOf(await respFuture);
+      if (raw == null) {
         debugPrint('[DSDEBUG] refreshProfile: configMapOf null');
         return false;
       }
+      final data = await KmHooks.convert(id, profile.url, raw);
       _storeLives(data);
       _storeParses(id, data);
       final list = _parseConfigMap(data, profile.url);

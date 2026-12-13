@@ -19,6 +19,7 @@ import 'package:ds_player/services/infra/path_picker.dart';
 import 'package:ds_player/services/gateway/push_inbox.dart'
     show PendingSitePreset;
 import 'package:ds_player/services/site/site_service.dart';
+import 'package:ds_player/km/km_ui.dart'; // km fork
 import 'package:ds_player/services/t4/cms_client.dart';
 import 'package:ds_player/services/t4/live_profiles.dart';
 import 'package:ds_player/services/t4/live_service.dart' show LiveSource;
@@ -637,6 +638,7 @@ class _SiteManageTabState extends State<SiteManageTab> {
               ),
             ),
           ),
+        const KmSettingsTile(), // km fork 四卡入口
         _groupTitle(context, '接口配置'),
         Card(
           margin: EdgeInsets.zero,

@@ -42,6 +42,19 @@ object FfmpegDecoderLoader {
     @Synchronized
     fun ensureLoaded(context: Context): Boolean {
         if (loaded) return true
+        // km fork：本体内置的 so（KmModules 解到 files/plugins/ffmpeg，本应用私有目录，
+        // 不经 PluginTrust）优先；没有再走插件 APK
+        val own = java.io.File(context.filesDir, "plugins/ffmpeg")
+        if (java.io.File(own, "libffmpegJNI.so").exists()) {
+            try {
+                for (name in LIBS) System.load("${own.absolutePath}/$name")
+                loaded = true
+                android.util.Log.i("DSDEBUG-NATIVE", "ffmpeg decoder so loaded from bundled $own")
+                return true
+            } catch (e: Throwable) {
+                android.util.Log.w("DSDEBUG-NATIVE", "bundled ffmpeg load failed: $e")
+            }
+        }
         val dir = try {
             @Suppress("DEPRECATION")
             context.packageManager.getPackageInfo(PLUGIN_PKG, 0)

@@ -47,9 +47,23 @@ jobs:
       - name: flutter pub get
         run: flutter pub get
 
-      - name: 静态检查（只看 lib/km，报错不阻断，供迭代参考）
+      - name: 内置模块 so 复制进 assets/km/native（MPV/QJS/FFmpeg，只取 arm64）
+        run: |
+          for p in mpv qjs ffmpeg; do
+            cp ext/plugin_$p/app/src/main/jniLibs/arm64-v8a/*.so assets/km/native/$p/
+            cp ext/plugin_$p/app/src/main/assets/plugin.json assets/km/native/$p/
+          done
+          # libmediakitandroidhelper 是 JNI 库，本体本来就带，不重复打
+          rm -f assets/km/native/mpv/libmediakitandroidhelper.so
+          du -ch assets/km/native/*/*.so | tail -1
+
+      - name: 静态检查（km 改动涉及的文件，报错不阻断，供迭代参考）
         continue-on-error: true
-        run: flutter analyze --no-pub lib/km || true
+        run: flutter analyze --no-pub lib/km lib/main.dart lib/services/site/site_service.dart lib/pages/detail/detail_controller.dart lib/pages/home/home_page.dart lib/pages/settings/tabs/site_manage_tab.dart test/km_convert_test.dart
+
+      - name: 转换层单测
+        continue-on-error: true
+        run: flutter test --no-pub test/km_convert_test.dart
 
       - name: 临时 keystore（写到 AGP 读的 debug.keystore 三个位置）
         run: |
@@ -65,7 +79,13 @@ jobs:
         run: sed -i 's/^org.gradle.offline=true/org.gradle.offline=false/' android/gradle.properties
 
       - name: 构建 arm64 release
-        run: flutter build apk --release --split-per-abi --target-platform android-arm64 --obfuscate --split-debug-info=build/symbols --no-pub
+        # Maven Central 偶发 429：最多重试 3 次
+        run: |
+          for i in 1 2 3; do
+            flutter build apk --release --split-per-abi --target-platform android-arm64 --obfuscate --split-debug-info=build/symbols --no-pub && exit 0
+            echo "::warning::第 $i 次构建失败，60 秒后重试"; sleep 60
+          done
+          exit 1
 
       - name: 校验签名并改名
         id: out

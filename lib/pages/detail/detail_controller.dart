@@ -995,9 +995,25 @@ class DetailController extends GetxController {
   void _armFirstFrameWatch() {
     _firstFrameWatch?.cancel();
     final seq = _playSeq;
-    _firstFrameWatch = Timer(const Duration(seconds: 12), () {
-      unawaited(_handlePlayStall(seq, '首帧超时12s'));
+    // km fork：12s → 8s；超时先换下一条线路，线路用尽再走上游内核降级链
+    _firstFrameWatch = Timer(const Duration(seconds: 8), () {
+      if (_kmTryNextLine(seq)) return;
+      unawaited(_handlePlayStall(seq, '首帧超时8s'));
     });
+  }
+
+  /// km fork：首帧超时换线。返回 true = 已处理（换了线或其实已在播）
+  bool _kmTryNextLine(int seq) {
+    if (_closed || seq != _playSeq || _switching) return false;
+    final k = player;
+    if (k == null) return false;
+    if (k.firstFrameAt != null || k.positionInMilliseconds > 0) return true;
+    final next = lineIndex.value + 1;
+    final ep = episodeIndex.value;
+    if (next >= lines.length || ep >= lines[next].episodes.length) return false;
+    SmartDialog.showToast('首帧超时 8 秒，已切到下一条线路');
+    unawaited(playEpisode(next, ep));
+    return true;
   }
 
   void _disarmFirstFrameWatch() {

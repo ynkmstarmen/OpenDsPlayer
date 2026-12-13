@@ -2,6 +2,7 @@ import 'dart:async' show Timer, runZonedGuarded, unawaited;
 import 'dart:io';
 import 'dart:ui' show PlatformDispatcher;
 
+import 'package:ds_player/km/km_selfcheck.dart';
 import 'package:audio_service/audio_service.dart' as mas;
 import 'package:ds_player/common/constants.dart';
 import 'package:ds_player/common/widgets/back_detector.dart';
@@ -381,6 +382,7 @@ Future<void> _bootstrap() async {
     ..put(MusicDownloadService())
     ..put(MusicRadarService())
     ..put(MusicController())
+    ..put(KmSelfCheck()) // km fork 启动自检
     ..put(CastService()); // DLNA 投屏控制点（docs/player/DLNA-CAST-DESIGN.md）
 
   T4Request.init();
@@ -509,6 +511,7 @@ Future<void> _bootstrap() async {
   }
 
   runApp(const MyApp());
+  unawaited(KmSelfCheck.to.start()); // km fork：不阻塞首页
 
   // 自测钩子：DS_SELFTEST=detail 启动后自动进「首个分类 → 首个影片 → 播放」，
   // 用于发布前端到端验证（正常使用不受影响）。

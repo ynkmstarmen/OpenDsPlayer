@@ -266,6 +266,12 @@ flutter:
     - path: assets/images/  # 根下全图：loading.webp=缓冲动画；default_cover.webp=音乐唱片芯；app_icon.png=profile 头像+源图标 assets:// 目标；dance_loading.webp/dance4.webp=内置加载动画（q75/q65 转自原 GIF）；hudie.gif=内置加载动画
     - path: assets/images/fileicon/  # 文件类型图标（book/collect/doc/file/folder/image/music/pdf/video/xls/zip）
     - path: assets/images/plugin_icon/  # 服务卡「主动启动中」四点 spinner（loading.png；autoStartAll 拉起不渲染）
+    # km fork：订阅占位、本地快照、GitHub 内置源、内置模块 so（CI 复制进 native/*）
+    - path: assets/km/
+    - path: assets/km/snapshot/
+    - path: assets/km/native/mpv/
+    - path: assets/km/native/qjs/
+    - path: assets/km/native/ffmpeg/
     - path: assets/tray/  # 桌面托盘图标（Windows Shell_NotifyIcon；16/32/48 三尺寸小 ico，desktop_tray.dart 消费）
     - path: DISCLAIMER.md  # 免责声明单一来源（仓库展示与 App 内阅读同一文件，disclaimer_page 加载）
     - path: PRIVACY.md  # 隐私政策单一来源（privacy_page 加载）

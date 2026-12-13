@@ -24,6 +24,7 @@ import 'package:ds_player/common/widgets/vod_grid.dart';
 import 'package:ds_player/common/widgets/vod_card_layout_controller.dart';
 import 'package:ds_player/pages/shared/vod_layout_sheet.dart';
 import 'package:ds_player/pages/home/home_controller.dart';
+import 'package:ds_player/km/km_ui.dart'; // km fork
 import 'package:ds_player/pages/web/web_pane.dart';
 import 'package:ds_player/services/site/site_service.dart';
 import 'package:ds_player/services/site/detail_source_queue.dart';
@@ -152,6 +153,10 @@ class _HomePageState extends State<HomePage> {
       backgroundColor: AppBackground.scaffoldColor,
       body: SafeArea(
         bottom: false,
+        // km fork：顶部自检状态条
+        child: Column(children: [
+          const KmStatusBar(),
+          Expanded(child:
         // 只读 error：错误时整页重试合理；loading 的响应域已下沉到网格
         // sliver 与进度条位（分类栏/轮播区不再随之重建闪烁，对齐点播页）
         child: Obx(() {
@@ -211,7 +216,8 @@ class _HomePageState extends State<HomePage> {
               ],
             );
           });
-        }),
+        })),
+        ]),
       ),
     );
   }
