@@ -63,9 +63,9 @@ abstract final class KmModules {
           dir.createSync(recursive: true);
           for (final l in libs) {
             final bytes = (await rootBundle.load('$base/$l')).buffer.asUint8List();
-            final tmp = File('${dir.path}/$l.tmp');
-            tmp.writeAsBytesSync(bytes, flush: true);
-            tmp.renameSync('${dir.path}/$l');
+            File('${dir.path}/$l.tmp')
+              ..writeAsBytesSync(bytes, flush: true)
+              ..renameSync('${dir.path}/$l');
           }
           metaFile.writeAsStringSync(meta, flush: true);
           changed = true;

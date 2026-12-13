@@ -212,7 +212,7 @@ abstract final class KmConvert {
       await Future.wait([for (var i = 0; i < parallel; i++) worker()]);
     }
     return KmConvertResult(
-      {'sites': out.values.toList(), if (parses != null) 'parses': parses},
+      {'sites': out.values.toList(), 'parses': ?parses},
       jarSkipped: jar,
       otherSkipped: other,
       repos: ok,
