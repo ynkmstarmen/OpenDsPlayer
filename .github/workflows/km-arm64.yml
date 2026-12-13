@@ -79,13 +79,21 @@ jobs:
         run: |
           mkdir -p ~/.gradle/init.d
           cat > ~/.gradle/init.d/km-mirror.gradle <<'G'
+          // 只改写已有的 mavenCentral 地址，不新增仓库（flutter_tools 的 included build 设了
+          // PREFER_SETTINGS，额外加项目仓库会直接报错）
           def km = 'https://maven-central.storage-download.googleapis.com/maven2/'
+          def swap = { RepositoryHandler rh ->
+              rh.withType(MavenArtifactRepository).configureEach { r ->
+                  if (r.url.toString().contains('repo.maven.apache.org')) r.url = km
+              }
+          }
           beforeSettings { s ->
-              s.pluginManagement.repositories { maven { url km } }
+              swap(s.pluginManagement.repositories)
+              swap(s.dependencyResolutionManagement.repositories)
           }
           allprojects {
-              buildscript.repositories { maven { url km } }
-              repositories { maven { url km } }
+              swap(buildscript.repositories)
+              swap(repositories)
           }
           G
 
