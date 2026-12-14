@@ -14,9 +14,10 @@ void main() {
     expect(KmConvert.decode('2423abcdef'), isNull);
   });
 
-  test('expand: 多仓展开、嵌套一层、相对地址按仓补全、jar 跳过计数、去重', () async {
+  test('expand: 多仓展开、嵌套一层、相对地址按仓补全、jar 收录（仓级 spider 相对地址）/无 spider 跳过、去重', () async {
     final repos = <String, dynamic>{
       'https://a.com/x/a.json': {
+        'spider': './jar/s.jar;md5;0123456789abcdef0123456789abcdef',
         'sites': [
           {'key': 'k1', 'name': 'CMS', 'type': 1, 'api': 'https://cms.com/api.php/provide/vod'},
           {'key': 'k2', 'name': 'JS', 'type': 3, 'api': './js/a.js'},
@@ -32,6 +33,7 @@ void main() {
         'sites': [
           {'key': 'dup', 'name': 'CMS', 'type': 1, 'api': 'https://cms.com/api.php/provide/vod'},
           {'key': 'py', 'name': 'PY', 'type': 3, 'api': 'https://c.com/p.py'},
+          {'key': 'j2', 'name': 'JAR-无spider', 'type': 3, 'api': 'csp_Bili'},
         ],
       },
     };
@@ -51,8 +53,10 @@ void main() {
     );
     final sites = (r.config['sites'] as List).cast<Map>();
     expect(r.jarSkipped, 1);
+    expect(r.jarAccepted, 1);
     expect(r.reposFailed, 1);
-    expect(sites.length, 4); // CMS(去重) + JS + PY + gh
+    expect(sites.length, 5); // CMS(去重) + JS + JAR + PY + gh
+    expect(sites.any((s) => s['api'] == 'csp_XBPQ@https://a.com/x/jar/s.jar;md5;0123456789abcdef0123456789abcdef'), isTrue);
     expect(sites.any((s) => s['api'] == 'https://a.com/x/js/a.js'), isTrue);
     expect(sites.every((s) => (s['key'] as String).startsWith('km_')), isTrue);
   });

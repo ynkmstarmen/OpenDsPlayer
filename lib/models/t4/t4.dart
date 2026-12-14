@@ -105,6 +105,10 @@ class T4Site {
   /// 解析；无协议层六方法（detail 走 WebVodRegistry 静态数据）
   bool get isWeb => sourceType == 'web';
 
+  /// km fork：TVBox jar 源（type=3 `csp_*`，api = `csp_类名@jar地址`），
+  /// T4Client 据此把六方法转发给 KmJarClient（Android 原生 DexClassLoader）
+  bool get isJar => sourceType == 'jar';
+
   /// 反解为 TVBox 配置 type 数字（源配置查看/导出口径，2026-10-11 换源
   /// 长按菜单）：cms0→0 / cms1→1 / type=3 家族（py/qjs/drpy3/web）→ 3 / t4→4
   int get tvboxType => switch (sourceType) {
@@ -116,7 +120,8 @@ class T4Site {
         'qjs-local' ||
         'drpy3-online' ||
         'drpy3-local' ||
-        'web' => 3,
+        'web' ||
+        'jar' => 3,
         _ => 4,
       };
 
@@ -131,7 +136,7 @@ class T4Site {
   /// 由 T4Client 分发给各自通道执行、不消费 api 地址（py-local 的 api 恒空串，
   /// web 的 api 是 HTML 页面地址），
   /// 入口过滤（如聚合搜索「可搜索源」）不得拿 api 空否挡它们。
-  bool get usesHttpApi => !isPy && !isQjs && !isDrpy3 && !isCms && !isWeb;
+  bool get usesHttpApi => !isPy && !isQjs && !isDrpy3 && !isCms && !isWeb && !isJar;
 
   factory T4Site.fromJson(Map<String, dynamic> json) {
     final ext = json['ext'];

@@ -1,12 +1,14 @@
 import 'dart:convert' show base64, jsonEncode, utf8;
 
+import 'package:ds_player/km/km_jar.dart';
 import 'package:ds_player/utils/json_utils.dart';
 import 'package:ds_player/utils/url_normalize.dart';
 
 /// 转换结果：config 交给上游 SiteController._parseConfigMap（只认 sites 数组）
 class KmConvertResult {
-  KmConvertResult(this.config, {this.jarSkipped = 0, this.otherSkipped = 0, this.repos = 0, this.reposFailed = 0});
+  KmConvertResult(this.config, {this.jarSkipped = 0, this.jarAccepted = 0, this.otherSkipped = 0, this.repos = 0, this.reposFailed = 0});
   final Map<String, dynamic> config;
+  final int jarAccepted;
   final int jarSkipped;
   final int otherSkipped;
   final int repos;
@@ -20,7 +22,8 @@ typedef KmFetch = Future<dynamic> Function(String url);
 /// 上游 `_parseConfigMap` 本来就吃 TVBox 站点格式（type 0/1 CMS、type 3 的
 /// js/drpy2/drpy3/py(hipy)/html、type 4 T4），这里只补它没有的三件事：
 /// 多仓展开、常见混淆解码、跨仓规范化（相对地址按各仓自己的地址补全、key 重写去重）。
-/// jar（`csp_*`）源跑不了：跳过并计数。
+/// jar（`csp_*`）源：带 jar 地址（站点 `jar` 或仓级 `spider`）的收进来交给原生宿主（KmJarClient），
+/// 拿不到 jar 地址的跳过并计数。
 abstract final class KmConvert {
   static const maxRepos = 120;
   static const maxDepth = 2;
@@ -107,11 +110,20 @@ abstract final class KmConvert {
   static String _rel(String v, String base) =>
       (v.startsWith('./') || v.startsWith('../')) && base.isNotEmpty ? normalizeRelativeUrl(v, [base]) : v;
 
-  /// 收一个仓的 sites 进 [out]（按 type|api|ext 去重），返回 (jar 数, 其它跳过数)
-  static (int, int) _collect(List sites, String base, String repoName, Map<String, Map<String, dynamic>> out) {
-    var jar = 0, other = 0;
+  /// 收一个仓的 sites 进 [out]（按 type|api|ext 去重），返回 (jar 跳过数, 其它跳过数, jar 收录数)
+  static (int, int, int) _collect(List sites, String base, String repoName, Map<String, Map<String, dynamic>> out,
+      {Object? spider}) {
+    var jar = 0, other = 0, jarOk = 0;
     for (final raw in sites) {
       if (raw is! Map) continue;
+      final jarApi = KmJarClient.apiOf(raw, spider: spider, base: base);
+      if (jarApi != null) {
+        final s = Map<String, dynamic>.from(raw)..remove('jar');
+        s['api'] = jarApi;
+        if (s['ext'] is String) s['ext'] = _rel(s['ext'] as String, base);
+        if (_put(s, repoName, out)) jarOk++;
+        continue;
+      }
       if (isJar(raw)) {
         jar++;
         continue;
@@ -128,25 +140,33 @@ abstract final class KmConvert {
       for (final f in const ['icon', 'logo']) {
         if (s[f] is String) s[f] = _rel(s[f] as String, base);
       }
-      final id = 'km_${hash8('${s['type']}|${s['api']}|${_extKey(s['ext'])}')}';
-      if (out.containsKey(id)) continue;
-      s['key'] = id; // 跨仓不撞、刷新后不变（历史/收藏靠 key）
-      final name = (s['name'] ?? '').toString().trim();
-      s['name'] = name.isEmpty ? id : name;
-      if (repoName.isNotEmpty) s['kmRepo'] = repoName;
-      out[id] = s;
+      _put(s, repoName, out);
     }
-    return (jar, other);
+    return (jar, other, jarOk);
+  }
+
+  /// key 重写去重后放进 [out]；已有返回 false
+  static bool _put(Map<String, dynamic> s, String repoName, Map<String, Map<String, dynamic>> out) {
+    final id = 'km_${hash8('${s['type']}|${s['api']}|${_extKey(s['ext'])}')}';
+    if (out.containsKey(id)) return false;
+    s['key'] = id; // 跨仓不撞、刷新后不变（历史/收藏靠 key）
+    final name = (s['name'] ?? '').toString().trim();
+    s['name'] = name.isEmpty ? id : name;
+    if (repoName.isNotEmpty) s['kmRepo'] = repoName;
+    out[id] = s;
+    return true;
   }
 
   /// 单仓配置规范化（快照卡 / 单仓地址）
   static KmConvertResult normalizeSingle(Map config, String url, {List extra = const []}) {
     final out = <String, Map<String, dynamic>>{};
-    final (jar, other) = _collect(config['sites'] is List ? config['sites'] as List : const [], url, '', out);
-    final (j2, o2) = _collect([for (final e in extra) if (e is Map && e['api'] != null) e], '', 'github', out);
+    final (jar, other, ok1) =
+        _collect(config['sites'] is List ? config['sites'] as List : const [], url, '', out, spider: config['spider']);
+    final (j2, o2, ok2) = _collect([for (final e in extra) if (e is Map && e['api'] != null) e], '', 'github', out);
     return KmConvertResult(
       {'sites': out.values.toList(), if (config['parses'] is List) 'parses': config['parses']},
       jarSkipped: jar + j2,
+      jarAccepted: ok1 + ok2,
       otherSkipped: other + o2,
       repos: 1,
     );
@@ -170,8 +190,8 @@ abstract final class KmConvert {
     enqueue([for (final e in extra) if (e is Map && e['api'] == null && e['url'] != null) e], '', 1);
 
     final out = <String, Map<String, dynamic>>{};
-    final (gj, go) = _collect([for (final e in extra) if (e is Map && e['api'] != null) e], '', 'github', out);
-    var jar = gj, other = go, ok = 0, failed = 0;
+    final (gj, go, gk) = _collect([for (final e in extra) if (e is Map && e['api'] != null) e], '', 'github', out);
+    var jar = gj, other = go, jarOk = gk, ok = 0, failed = 0;
     List? parses;
 
     Future<void> one((String, String, int) item) async {
@@ -186,9 +206,10 @@ abstract final class KmConvert {
       }
       if (cfg['sites'] is List) {
         ok++;
-        final (j, o) = _collect(cfg['sites'] as List, url, name, out);
+        final (j, o, k) = _collect(cfg['sites'] as List, url, name, out, spider: cfg['spider']);
         jar += j;
         other += o;
+        jarOk += k;
         if (parses == null && cfg['parses'] is List && (cfg['parses'] as List).isNotEmpty) {
           parses = cfg['parses'] as List;
         }
@@ -214,6 +235,7 @@ abstract final class KmConvert {
     return KmConvertResult(
       {'sites': out.values.toList(), 'parses': ?parses},
       jarSkipped: jar,
+      jarAccepted: jarOk,
       otherSkipped: other,
       repos: ok,
       reposFailed: failed,

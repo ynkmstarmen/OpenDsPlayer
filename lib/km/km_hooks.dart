@@ -45,7 +45,7 @@ abstract final class KmHooks {
     final r = isIndex ? await KmConvert.expand(data, url, T4Request.get) : KmConvert.normalizeSingle(data, url);
     GStorage.site.put(jarKey(profileId), r.jarSkipped);
     debugPrint('[km] convert $profileId: sites=${(r.config['sites'] as List).length} '
-        'jar=${r.jarSkipped} other=${r.otherSkipped} repos=${r.repos} failed=${r.reposFailed}');
+        'jar=${r.jarAccepted}(跳过${r.jarSkipped}) other=${r.otherSkipped} repos=${r.repos} failed=${r.reposFailed}');
     return r.config;
   }
 }

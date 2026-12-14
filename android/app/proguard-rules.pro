@@ -40,3 +40,13 @@
 # configurations.all exclude 断掉）：R8 解析 datasource 类图时对其 smbj 引用
 # 缺类，-dontwarn 豁免——运行期不走 smb:// scheme 永不触达，DsPlayer 无 SMB 源。
 -dontwarn com.hierynomus.**
+
+# km fork：jar 爬虫（csp_*）在运行期由 DexClassLoader 加载，按原名引用本体的 CatVod 契约类和
+# OkHttp/Gson（R8 看不到这些调用）——改名或裁剪都会让 jar 里的类找不到父类/方法。
+-keep class com.github.catvod.crawler.** { *; }
+-keep class okhttp3.** { *; }
+-keep class okio.** { *; }
+-keep class com.google.gson.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keepattributes Signature,*Annotation*

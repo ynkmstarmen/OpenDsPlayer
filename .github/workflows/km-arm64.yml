@@ -59,7 +59,7 @@ jobs:
 
       - name: 静态检查（km 改动涉及的文件，报错不阻断，供迭代参考）
         continue-on-error: true
-        run: flutter analyze --no-pub lib/km lib/main.dart lib/services/site/site_service.dart lib/pages/detail/detail_controller.dart lib/pages/home/home_page.dart lib/pages/settings/tabs/site_manage_tab.dart test/km_convert_test.dart
+        run: flutter analyze --no-pub lib/km lib/main.dart lib/services/site/site_service.dart lib/pages/detail/detail_controller.dart lib/pages/home/home_page.dart lib/pages/settings/tabs/site_manage_tab.dart lib/services/t4/t4_client.dart lib/services/gateway/local_gateway.dart lib/models/t4/t4.dart test/km_convert_test.dart
 
       - name: 转换层单测
         continue-on-error: true

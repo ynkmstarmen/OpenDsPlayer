@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:ds_player/km/km_jar.dart'; // km fork
 import 'package:ds_player/services/gateway/media_proxy_isolate.dart';
 import 'dart:convert' show base64Url, jsonEncode;
 import 'dart:io';
@@ -292,6 +293,17 @@ class LocalGateway {
         }
       } else if (path == '/api' || path.startsWith('/api/')) {
         await _handleProxy(req);
+      } else if (path == '/proxy') {
+        // km fork：jar 爬虫自拼的 TVBox 代理地址（不带 siteKey）。do=ck 是爬虫探网关端口
+        final q = req.uri.queryParameters;
+        final jarSite = KmJarClient.lastSite;
+        if (q['do'] == 'ck') {
+          _text(req, 200, 'ok');
+        } else if (jarSite == null) {
+          _text(req, 404, 'no jar site');
+        } else {
+          await _writeProxyResult(req, await _callJarProxy(req, jarSite));
+        }
       } else if (path == '/file' || path.startsWith('/file/')) {
         await serveFile(req);
       } else if (path == '/mediaProxy' || path == '/webResource') {
@@ -494,6 +506,8 @@ class LocalGateway {
     } else if (site.isPy) {
       final result = await _callPyProxy(req, site);
       await _writeProxyResult(req, result);
+    } else if (site.isJar) {
+      await _writeProxyResult(req, await _callJarProxy(req, site));
     } else if (site.isDrpy3) {
       // drpy3 源代理：引擎内源 proxy 钩子（五元组，如央视频 wasm 解密链路）
       final segUrl = req.uri.queryParameters['url'] ?? '';
@@ -589,6 +603,16 @@ class LocalGateway {
       }
     } catch (e) {
       debugPrint('[gateway] qjs proxy failed: $e');
+      return null;
+    }
+  }
+
+  /// km fork：jar 源代理（原生 Spider.proxy / Proxy.proxy / Init.proxyInvoke）
+  Future<List?> _callJarProxy(HttpRequest req, T4Site site) async {
+    try {
+      return await KmJarClient(site).proxy(_proxyParams(req));
+    } catch (e) {
+      debugPrint('[gateway] jar proxy failed: $e');
       return null;
     }
   }

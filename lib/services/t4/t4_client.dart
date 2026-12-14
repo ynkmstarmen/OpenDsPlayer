@@ -12,6 +12,7 @@ import 'package:ds_player/services/drpy3/drpy3_spider_client.dart';
 import 'package:ds_player/services/web/web_resolvers.dart' show WebVodRegistry;
 import 'package:ds_player/services/qjs_plugin/qjs_spider_client.dart';
 import 'package:ds_player/services/t4/cms_client.dart';
+import 'package:ds_player/km/km_jar.dart';
 import 'package:ds_player/utils/url_normalize.dart';
 
 /// T4 (drpyS) 六大接口客户端。全部 GET，直接对 site.api 拼参。
@@ -38,11 +39,14 @@ class T4Client {
   CmsClient? _cms;
   CmsClient get cms => _cms ??= CmsClient(site);
 
+  KmJarClient? _jar; // km fork
+  KmJarClient get jar => _jar ??= KmJarClient(site);
+
   /// 慢查询阈值：超过打 W 级（成功=I / 失败=timeout=E / 慢=W，docs/infra/LOGGER-DESIGN.md）
   static const _slowMs = 5000;
 
   String get _srcLabel =>
-      '${site.name}${site.isPy ? '[py]' : site.isQjs ? '[qjs]' : site.isDrpy3 ? '[drpy3]' : site.isCms ? '[cms${site.cmsType}]' : ''}';
+      '${site.name}${site.isPy ? '[py]' : site.isQjs ? '[qjs]' : site.isDrpy3 ? '[drpy3]' : site.isCms ? '[cms${site.cmsType}]' : site.isJar ? '[jar]' : ''}';
 
   /// 接口计时+日志包装（成功 I / 失败 E / >5s W；traceId 由 LogBus 快照
   /// 自动关联当前操作链）。所有源类型（http/py Binder/qjs 引擎）的耗时
@@ -161,6 +165,7 @@ class T4Client {
     if (site.isQjs) return qjs.home();
     if (site.isDrpy3) return drpy3.home();
     if (site.isCms) return cms.home();
+    if (site.isJar) return jar.home();
     // Web 源无协议层（UI 即源，docs/web/WEB-SOURCE-DESIGN.md）：内容区
     // 整体让位 WebPane，协议方法短路空页防误调（切源竞态窗口的 home 拉取）。
     // **空表必须可增长**：返回的 classes/list 会被直接赋进 RxList
@@ -215,6 +220,7 @@ class T4Client {
     if (site.isQjs) return qjs.category(tid: tid, pg: pg, ext: ext);
     if (site.isDrpy3) return drpy3.category(tid: tid, pg: pg, ext: ext);
     if (site.isCms) return cms.category(tid: tid, pg: pg, ext: ext);
+    if (site.isJar) return jar.category(tid: tid, pg: pg, ext: ext);
     if (site.isWeb) return T4Page(list: <T4Vod>[], page: pg, hasNext: false);
     final params = <String, String>{
       // drpyS 约定：ac+有 t → 分类分支（api.js 只检查键存在）；tid 空串
@@ -291,6 +297,7 @@ class T4Client {
     if (site.isQjs) return qjs.detail(vodId);
     if (site.isDrpy3) return drpy3.detail(vodId);
     if (site.isCms) return cms.detail(vodId);
+    if (site.isJar) return jar.detail(vodId);
     // Web 源：详情 = ds.openVod 推入的静态数据（WebVodRegistry，无协议层）
     if (site.isWeb) return WebVodRegistry.lookup(site.key, vodId);
     final json = await _get({'ac': 'detail', 'ids': vodId});
@@ -320,6 +327,7 @@ class T4Client {
     if (site.isQjs) return qjs.search(keyword, pg: pg);
     if (site.isDrpy3) return drpy3.search(keyword, pg: pg);
     if (site.isCms) return cms.search(keyword, pg: pg);
+    if (site.isJar) return jar.search(keyword, pg: pg);
     if (site.isWeb) return T4Page(list: <T4Vod>[], page: pg, hasNext: false);
     final json = await _get({'wd': keyword, 'pg': '$pg'});
     final list = _parseVodList(json?['list']);
@@ -347,6 +355,7 @@ class T4Client {
     if (site.isPy) return py.playRaw(playUrl: playUrl, flag: flag);
     if (site.isQjs) return qjs.playRaw(playUrl: playUrl, flag: flag);
     if (site.isDrpy3) return drpy3.playRaw(playUrl: playUrl, flag: flag);
+    if (site.isJar) return jar.playRaw(playUrl: playUrl, flag: flag);
     // Web 源：直链集（电视 HLS/FLV 等无 resolve 标记）无 play 协议——
     // null → PlayResolver 直链兜底；webresolve:// 哨兵在 resolver 前置拦截
     if (site.isWeb) return Future.value(null);
@@ -372,12 +381,13 @@ class T4Client {
     if (site.isPy) return py.action(action: action, value: value);
     if (site.isQjs) return qjs.action(action);
     if (site.isDrpy3) return drpy3.action(action, value: value);
+    if (site.isJar) return jar.action(action);
     return T4Request.get(_uri({'ac': 'action', 'action': action, 'value': value}).toString());
   }
 
   /// 测活：detail ids=1 空跑
   Future<bool> ping() async {
-    if (site.isQjs) {
+    if (site.isQjs || site.isJar) {
       try {
         final r = await home();
         return r != null && (r.list.isNotEmpty || r.classes.isNotEmpty);

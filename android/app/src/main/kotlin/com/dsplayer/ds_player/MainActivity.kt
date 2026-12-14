@@ -303,6 +303,8 @@ class MainActivity : AudioServiceActivity() {
         PyPluginBridge.register(this, flutterEngine.dartExecutor.binaryMessenger)
         // 通用文件/目录选择桥（services/path_picker.dart）：SAF 选择器 + 厂商兼容
         PathPickerBridge.register(this, flutterEngine.dartExecutor.binaryMessenger)
+        // km fork：TVBox jar（csp_*）爬虫宿主（lib/km/km_jar.dart ↔ MethodChannel km/jar）
+        com.dsplayer.ds_player.km.KmJarBridge.register(this, flutterEngine.dartExecutor.binaryMessenger)
         // 桥接式内核插件宿主（docs/player/BRIDGE-KERNEL-DESIGN.md）：
         // DexClassLoader 加载插件桥类（IJK 等 Java 层播放器内核），SurfaceProducer 出帧
         KernelBridgeHost.register(

@@ -2,6 +2,7 @@ import 'dart:convert' show JsonEncoder, jsonEncode;
 import 'dart:io' show Directory, File;
 import 'dart:async' show unawaited;
 
+import 'package:ds_player/km/km_jar.dart';
 import 'package:ds_player/utils/json_utils.dart';
 
 import 'package:ds_player/http/init.dart' show T4Request;
@@ -1369,6 +1370,19 @@ class SiteController extends GetxController {
         if (!isDr3 && na.startsWith('file://')) {
           isDr3 = sniffDrpy3File(na);
         }
+      }
+      // km fork：jar（csp_*）源走原生 DexClassLoader 宿主；jar 地址拼进 api（见 KmJarClient.apiOf）
+      final jarApi = KmJarClient.supported
+          ? KmJarClient.apiOf(map, spider: json['spider'], base: configUrl)
+          : null;
+      if (jarApi != null) {
+        final site = T4Site.fromJson(map);
+        if (site.key.isEmpty) continue;
+        site.api = jarApi;
+        site.sourceType = 'jar';
+        if (site.category.isEmpty) site.category = '影视';
+        list.add(site);
+        continue;
       }
       if (!isPy && !isJs && !isCms && !isWeb && typeStr != '4') continue;
       final site = T4Site.fromJson(map);

@@ -135,3 +135,9 @@ kotlin {
 flutter {
     source = "../.."
 }
+
+// km fork：jar 爬虫（csp_*）普遍按原名用宿主的 OkHttp/Gson（与 StreamBox 宿主提供的集合一致）
+dependencies {
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.google.code.gson:gson:2.11.0")
+}

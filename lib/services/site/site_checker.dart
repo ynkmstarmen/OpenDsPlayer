@@ -366,6 +366,7 @@ Future<String?> engineUnavailableReason(T4Site s) async {
     if (!installed) return '未安装 Python 引擎插件';
     return null;
   }
+  if (s.isJar && !Platform.isAndroid) return 'jar 源仅 Android'; // km fork
   if (s.isQjs || s.isDrpy3) {
     final av = await Drpy3Service.availability().timeout(
       const Duration(seconds: 5),
