@@ -56,14 +56,14 @@ object KmJarBridge {
     }
 
     /** 本地网关端口（Dart 每次调用随 site 带来；爬虫拼 http://127.0.0.1:<port>/proxy 用） */
-    @Volatile private var port = 9978
+    @Volatile private var gwPort = 9978
 
     private val api = object : SpiderApi {
-        override fun getAddress(local: Boolean) = "http://127.0.0.1:$port/"
-        override fun getPort() = port.toString()
+        override fun getAddress(local: Boolean): String = "http://127.0.0.1:$gwPort/"
+        override fun getPort(): String = gwPort.toString()
         override fun log(message: String) { Log.d(TAG, message) }
-        override fun webParse(url: String, headers: String) = "" // shortcut: 不做 WebView 嗅探，交给播放器侧 parse 流程
-        override fun multiReq(requests: com.google.gson.JsonArray) = "" // shortcut: 批量请求未实现
+        override fun webParse(url: String, headers: String): String = "" // shortcut: 不做 WebView 嗅探，交给播放器侧 parse 流程
+        override fun multiReq(requests: com.google.gson.JsonArray): String = "" // shortcut: 批量请求未实现
     }
 
     fun register(act: Activity, messenger: BinaryMessenger) {
@@ -73,7 +73,7 @@ object KmJarBridge {
             pool.execute {
                 try {
                     val site = call.argument<Map<String, Any?>>("site") ?: error("缺少 site")
-                    (site["port"] as? Number)?.let { port = it.toInt() }
+                    (site["port"] as? Number)?.let { gwPort = it.toInt() }
                     val out: Any? = when (call.method) {
                         "call" -> invoke(site, call.argument<String>("method") ?: "", call.argument<List<Any?>>("args") ?: emptyList())
                         "proxy" -> proxy(site, call.argument<Map<String, String>>("params") ?: emptyMap())
