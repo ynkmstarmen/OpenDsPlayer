@@ -1,1 +1,974 @@
-{"_comment":"本地已验证快照（占位）。构建/注入时替换为转换后的 lite 站点列表：{\"sites\":[...]}，api 必须是绝对地址。","sites":[]}
+{
+ "_comment": "本地已验证快照：内置 GitHub 源 106 条（lite 10 + full 96）的转换后固化副本，离线兜底。由 Hark 本地脚本生成，勿手改。",
+ "sites": [
+  {
+   "key": "km_7f4e55d6",
+   "name": "金鹰资源",
+   "type": 1,
+   "api": "https://jyzyapi.com/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_85627039",
+   "name": "无尽采集2",
+   "type": 1,
+   "api": "https://api.wujinapi.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_912ffbef",
+   "name": "红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_53e6d871",
+   "name": "光速资源",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_7280bab3",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "http://ffzy5.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_5c23314b",
+   "name": "虎牙资源",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_33172d6b",
+   "name": "最大资源",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_7126abf4",
+   "name": "豪华资源",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_3693b07c",
+   "name": "新浪采集",
+   "type": 1,
+   "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "key": "km_d8999b17",
+   "name": "魔都资源",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "lite"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E9%85%B7%E9%85%B7%5B%E5%AE%98%5D.js",
+   "name": "酷酷[官](cat)",
+   "key": "km_4e54706d",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E5%93%A9%E5%93%A9%5B%E5%AE%98%5D.js",
+   "name": "哩哩[官](cat)",
+   "key": "km_4fb02d71",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E6%9E%9C%E6%9E%9C%5B%E5%AE%98%5D.js",
+   "name": "果果[官](cat)",
+   "key": "km_294c56db",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E7%94%9C%E5%9C%88%E7%9F%AD%E5%89%A7%5B%E7%9F%AD%5D.js",
+   "name": "甜圈短剧[短](cat)",
+   "key": "km_dcdc8228",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E5%A5%87%E5%A5%87%5B%E5%AE%98%5D.js",
+   "name": "奇奇[官](cat)",
+   "key": "km_c663bf53",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E8%8D%90%E7%89%87.js",
+   "name": "荐片(cat)",
+   "key": "km_544600ab",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E8%81%9A%E5%90%88%E7%9F%AD%E5%89%A7%5B%E7%9F%AD%5D.js",
+   "name": "聚合短剧[短](cat)",
+   "key": "km_5c13bb84",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E5%97%B7%E5%91%9C%E5%8A%A8%E6%BC%AB%5B%E6%BC%AB%5D.js",
+   "name": "嗷呜动漫[漫](cat)",
+   "key": "km_95b5a353",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E6%9C%88%E5%85%89%E5%BD%B1%E8%A7%86.js",
+   "name": "月光影视(cat)",
+   "key": "km_cf12c8c0",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E6%B5%B7%E9%BE%9F.js",
+   "name": "海龟(cat)",
+   "key": "km_749a0250",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E5%A4%AE%E5%A4%AE%5B%E5%AE%98%5D.js",
+   "name": "央央[官](cat)",
+   "key": "km_3077bb53",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E5%96%9C%E5%88%B7%E5%88%B7.js",
+   "name": "喜刷刷(cat)",
+   "key": "km_0a7e33ab",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/lwyWei/hgsrc/main/hgsrc.js",
+   "name": "黄果短剧(cat)",
+   "key": "km_12037898",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_b6107833",
+   "name": "1080资源(优质资源库)",
+   "type": 0,
+   "api": "http://api.1080zyku.com/inc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_90532daa",
+   "name": "金鹰资源",
+   "type": 1,
+   "api": "http://jyzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_7dfe0647",
+   "name": "索尼资源",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_a36bc51c",
+   "name": "索尼资源",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_896c2ec1",
+   "name": "光速采集",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_d545b588",
+   "name": "无尽资源",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_c0fd1776",
+   "name": "百度资源",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_41e9ebba",
+   "name": "金鹰资源",
+   "type": 1,
+   "api": "https://jinyingzy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_afdcb496",
+   "name": "无尽采集",
+   "type": 1,
+   "api": "https://api.wujinapi.net/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_0a319454",
+   "name": "极速零一",
+   "type": 1,
+   "api": "https://ww96.taiee.xyz/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_71218506",
+   "name": "爱坤",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_dd785b10",
+   "name": "影视天涯",
+   "type": 1,
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_11e313fb",
+   "name": "ckzy采集",
+   "type": 1,
+   "api": "https://ckzy.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_c7d27ba7",
+   "name": "天涯资源",
+   "type": 1,
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_4aad2e4e",
+   "name": "ok资源",
+   "type": 1,
+   "api": "https://okzyw.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_63a20790",
+   "name": "闪电资源",
+   "type": 1,
+   "api": "http://sdzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_07d0b9a5",
+   "name": "第一资源",
+   "type": 1,
+   "api": "https://caiji.diyizy.net/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_bcfadb53",
+   "name": "牛牛资源",
+   "type": 1,
+   "api": "https://api.niuniuzy.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_ad98faf3",
+   "name": "丫丫资源",
+   "type": 1,
+   "api": "https://cj.yayazy.net/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_7f5211ed",
+   "name": "纯净采集",
+   "type": 1,
+   "api": "https://api.wsyzy.net/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_a876e994",
+   "name": "天堂采集",
+   "type": 1,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_5e9b7432",
+   "name": "U酷资源",
+   "type": 1,
+   "api": "https://api.ukuapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_99b375af",
+   "name": "电影天堂资源",
+   "type": 1,
+   "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_2f7f9092",
+   "name": "魔都资源",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_3776204b",
+   "name": "天堂资源",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_76187478",
+   "name": "暴风资源",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_3e35de5f",
+   "name": "暴风资源",
+   "type": 1,
+   "api": "https://bfzy2.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_56a3f1e8",
+   "name": "素博资源",
+   "type": 1,
+   "api": "https://subocaiji.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_5986a68a",
+   "name": "1080资源",
+   "type": 1,
+   "api": "https://api.1080zyku.com/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_40a74d8b",
+   "name": "优质资源",
+   "type": 1,
+   "api": "https://api.yzzy-api.com/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_1da437a2",
+   "name": "影视非凡[直连]",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_4431c304",
+   "name": "猫眼资源",
+   "type": 1,
+   "api": "https://api.maoyanapi.top/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_4d5f6dd8",
+   "name": "新4K采集",
+   "type": 1,
+   "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_8b630579",
+   "name": "速播资源",
+   "type": 1,
+   "api": "https://subocj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_2b8afc9e",
+   "name": "麒麟影音",
+   "type": 1,
+   "api": "https://www.qlys.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_900e1e3f",
+   "name": "三六采集",
+   "type": 1,
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_23c20e03",
+   "name": "360采集",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_d6a63c32",
+   "name": "茅台资源",
+   "type": 1,
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_1548642f",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_c9589c77",
+   "name": "量子资源",
+   "type": 1,
+   "api": "https://cj.lziapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_bc1ffa92",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_bc80adfc",
+   "name": "巨量资源",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_a9a0af5a",
+   "name": "量子资源",
+   "type": 1,
+   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "key": "km_0ca41b56",
+   "name": "如意资源",
+   "type": 1,
+   "api": "https://cj.rycjapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/kankanya_me.js",
+   "name": "看看鸭(dr2)",
+   "key": "km_17df3ff0",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E9%9B%B6%E5%BA%A6.js",
+   "name": "零度(dr2)",
+   "key": "km_35eec698",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E6%9C%A8%E5%85%AE%5B%E4%BC%98%5D.js",
+   "name": "木兮[优](dr2)",
+   "key": "km_a3426350",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E8%B1%86%E7%93%A3%5B%E5%AE%98%5D.js",
+   "name": "豆瓣[官](dr2)",
+   "key": "km_66c94487",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/aeete_com.js",
+   "name": "澳特影视(dr2)",
+   "key": "km_687584ef",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/tv_lxyy_club.js",
+   "name": "蓝光影库(dr2)",
+   "key": "km_9ae16315",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C%5B%E5%AE%98%5D.js",
+   "name": "百忙无果[官](dr2)",
+   "key": "km_63904fe3",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/jianyunys_com.js",
+   "name": "极速追剧(dr2)",
+   "key": "km_98baf1e3",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/sorani_net.js",
+   "name": "青空次元(dr2)",
+   "key": "km_2dc99aed",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/03%E5%BD%B1%E9%99%A2%5B%E4%BC%98%5D.js",
+   "name": "03影院[优](dr2)",
+   "key": "km_1beee406",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/kanmovie_com.js",
+   "name": "西瓜影视(dr2)",
+   "key": "km_d20258eb",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/zhuiying3_cc.js",
+   "name": "追影(dr2)",
+   "key": "km_92df8068",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js",
+   "name": "可可影视[优](dr2)",
+   "key": "km_75753f97",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%96%B0%E9%9F%A9%E5%89%A7%E7%BD%91.py",
+   "name": "新韩剧网(py)",
+   "key": "km_44cbdde3",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%B2%B3%E9%A9%AC%E7%9F%AD%E5%89%A7.py",
+   "name": "河马短剧(py)",
+   "key": "km_57368b00",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%93%9C%E5%AD%90.py",
+   "name": "瓜子(py)",
+   "key": "km_0db983e5",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%87%92%E6%87%92%E8%A7%86%E9%A2%91.py",
+   "name": "懒懒视频(py)",
+   "key": "km_1f7719f9",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/wxty.py",
+   "name": "上海看看(py)",
+   "key": "km_0024e07f",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E9%BA%A6%E7%94%B0%E5%BD%B1%E9%99%A2.py",
+   "name": "麦田影院(py)",
+   "key": "km_0b8881fc",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%96%B0%E6%B5%AA%E8%B5%84%E6%BA%90.py",
+   "name": "新浪资源(py)",
+   "key": "km_71323686",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E5%85%84%E5%BC%9F%E5%BD%B1%E8%A7%86.py",
+   "name": "兄弟影视(py)",
+   "key": "km_53f567a2",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%AB%AF%E6%9C%A8.py",
+   "name": "端木(py)",
+   "key": "km_d13a99e9",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E5%93%87%E5%93%87APP.py",
+   "name": "哇哇APP(py)",
+   "key": "km_cbaf5938",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/4K%E5%BD%B1%E8%A7%86.py",
+   "name": "4K影视(py)",
+   "key": "km_64661d38",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%88%B1%E7%93%9CAPP.py",
+   "name": "爱瓜APP(py)",
+   "key": "km_08a161cf",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E9%BA%BB%E9%9B%80%E8%A7%86%E9%A2%91.py",
+   "name": "麻雀视频(py)",
+   "key": "km_831736db",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yangshipin.py",
+   "name": "央视频(py)",
+   "key": "km_87c5abab",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%AC%A3%E6%AC%A3%E5%BD%B1%E8%A7%86.py",
+   "name": "欣欣影视(py)",
+   "key": "km_254af4ad",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/dandanqi.py",
+   "name": "蛋奇(py)",
+   "key": "km_0fbb182b",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%9C%8B%E5%AE%A2TV.py",
+   "name": "看客TV(py)",
+   "key": "km_f856f692",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yysub.py",
+   "name": "人人(py)",
+   "key": "km_c1971d93",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%8C%8E%E6%89%8BAPP.py",
+   "name": "猎手APP(py)",
+   "key": "km_252ab896",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/4KVM.py",
+   "name": "4KVM(py)",
+   "key": "km_e4428e1f",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7.py",
+   "name": "红果漫剧(py)",
+   "key": "km_ec777eca",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%8B%AC%E6%92%AD%E5%BA%93.py",
+   "name": "独播库(py)",
+   "key": "km_c2b39772",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%83%AD%E6%92%ADAPP.py",
+   "name": "热播APP(py)",
+   "key": "km_9d1d3445",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/%E5%B9%BF%E4%B8%9C%E8%8D%94%E6%9E%9D.py",
+   "name": "广东荔枝(py)",
+   "key": "km_a15e2b2f",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shortfilm.py",
+   "name": "聚合短剧(py)",
+   "key": "km_a9bcd45b",
+   "searchable": 1,
+   "kmTier": "full"
+  },
+  {
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/douban.py",
+   "name": "豆瓣(py)",
+   "key": "km_dbf84c0a",
+   "searchable": 1,
+   "kmTier": "full"
+  }
+ ]
+}

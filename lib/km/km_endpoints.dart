@@ -10,6 +10,10 @@ abstract final class KmEndpoints {
   static const snapshotUrl = 'km-asset://assets/km/snapshot/lite.sites.json';
   static const assetScheme = 'km-asset://';
 
+  /// 订阅未配置时，精简/完整卡直接用内置 GitHub 源（`#lite`/`#full` 取 github_sources.json 的一组）
+  static const builtinLiteUrl = 'km-asset://assets/km/github_sources.json#lite';
+  static const builtinFullUrl = 'km-asset://assets/km/github_sources.json#full';
+
   static Map<String, String> _map = const {};
   static bool _loaded = false;
 
@@ -35,14 +39,20 @@ abstract final class KmEndpoints {
   }
 
   static String? get manifest => of('manifest');
-  static String? get lite => of('lite');
-  static String? get full => of('full');
+  static String? get remoteLite => of('lite');
+  static String? get remoteFull => of('full');
+  static String get lite => remoteLite ?? builtinLiteUrl;
+  static String get full => remoteFull ?? builtinFullUrl;
   static String? get live => of('live');
 
-  /// lite/full 卡的配置地址（合并 github_sources 的对象）
-  static bool isMergeCard(String url) =>
-      url.isNotEmpty && (url == lite || url == full);
+  /// 精简/完整卡都还是内置源（订阅未配置）
+  static bool get builtinOnly => remoteLite == null && remoteFull == null;
 
-  /// 任一 km 卡（含快照）
-  static bool isCardUrl(String url) => url == snapshotUrl || isMergeCard(url);
+  /// 远程 lite/full 订阅（拉到后再并入 github_sources 的对象）
+  static bool isMergeCard(String url) =>
+      url.isNotEmpty && (url == remoteLite || url == remoteFull);
+
+  /// 任一 km 卡（含快照、内置源）
+  static bool isCardUrl(String url) =>
+      url == snapshotUrl || url == builtinLiteUrl || url == builtinFullUrl || isMergeCard(url);
 }

@@ -92,17 +92,20 @@ Future<void> showKmCardsSheet(BuildContext context) {
               subtitle: Text('${svc.phase.value} ${svc.detail.value}'
                   '${svc.manifestVersion.value.isEmpty ? '' : '\n订阅版本 ${svc.manifestVersion.value}'}'),
             ),
+            // 直播卡没配源就不显示（不内置直播源）
             for (final c in KmCard.values)
+              if (c != KmCard.live || c.url != null)
               ListTile(
                 autofocus: c == (active ?? KmCard.lite),
                 enabled: c.url != null,
                 leading: Icon(active == c ? Icons.radio_button_checked : Icons.radio_button_off),
                 title: Text(c.label),
                 subtitle: Text(c.url == null
-                    ? '未配置（公开构建只有占位地址）'
+                    ? '未配置'
                     : c == KmCard.live
                         ? 'm3u 直播源'
-                        : '站点 ${svc.siteCount(c)} · 已跳过 ${svc.jarSkipped(c)} 个 jar 源'),
+                        : '站点 ${svc.siteCount(c)} · 已跳过 ${svc.jarSkipped(c)} 个 jar 源'
+                            '${c.url!.startsWith('km-asset://') && c != KmCard.snapshot ? ' · 内置 GitHub 源' : ''}'),
                 onTap: () {
                   svc.switchCard(c);
                   Navigator.of(ctx).pop();

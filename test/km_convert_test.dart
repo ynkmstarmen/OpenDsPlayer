@@ -1,4 +1,8 @@
+import 'dart:convert' show jsonDecode;
+
 import 'package:ds_player/km/km_convert.dart';
+import 'package:ds_player/km/km_endpoints.dart';
+import 'package:ds_player/km/km_hooks.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -51,5 +55,18 @@ void main() {
     expect(sites.length, 4); // CMS(去重) + JS + PY + gh
     expect(sites.any((s) => s['api'] == 'https://a.com/x/js/a.js'), isTrue);
     expect(sites.every((s) => (s['key'] as String).startsWith('km_')), isTrue);
+  });
+
+  test('内置 GitHub 源：lite 10 / full 96，快照 106 条且 key 与转换层一致', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    final lite = await KmHooks.fetchConfig(KmEndpoints.builtinLiteUrl) as Map;
+    final full = await KmHooks.fetchConfig(KmEndpoints.builtinFullUrl) as Map;
+    expect((lite['sites'] as List).length, 10);
+    expect((full['sites'] as List).length, 96);
+    final snap = jsonDecode(await KmHooks.fetchConfig(KmEndpoints.snapshotUrl) as String) as Map;
+    final keys = {for (final s in snap['sites'] as List) (s as Map)['key']};
+    expect(keys.length, 106);
+    final conv = KmConvert.normalizeSingle(lite, KmEndpoints.builtinLiteUrl).config['sites'] as List;
+    expect(conv.every((s) => keys.contains((s as Map)['key'])), isTrue);
   });
 }

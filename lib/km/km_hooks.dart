@@ -21,19 +21,23 @@ abstract final class KmHooks {
     return v is int ? v : 0;
   }
 
-  /// 替代 refreshProfile 里的 `T4Request.get(url)`：多认一个 km-asset:// 打包资源
-  static Future<dynamic> fetchConfig(String url) {
-    if (url.startsWith(KmEndpoints.assetScheme)) {
-      return rootBundle.loadString(url.substring(KmEndpoints.assetScheme.length));
-    }
-    return T4Request.get(url);
+  /// 替代 refreshProfile 里的 `T4Request.get(url)`：多认一个 km-asset:// 打包资源，
+  /// `#组名` 表示取该 JSON 里的一组站点（内置 GitHub 源卡）
+  static Future<dynamic> fetchConfig(String url) async {
+    if (!url.startsWith(KmEndpoints.assetScheme)) return T4Request.get(url);
+    final path = url.substring(KmEndpoints.assetScheme.length);
+    final i = path.indexOf('#');
+    if (i < 0) return rootBundle.loadString(path);
+    final v = jsonDecode(await rootBundle.loadString(path.substring(0, i)));
+    final list = v is Map ? v[path.substring(i + 1)] : null;
+    return {'sites': list is List ? list : const []};
   }
 
   /// github_sources.json：{"lite":[站点...], "full":[站点...]}，按卡取对应一组
   static Future<List> _githubExtra(String url) async {
     try {
       final v = jsonDecode(await rootBundle.loadString('assets/km/github_sources.json'));
-      final list = v is Map ? v[url == KmEndpoints.lite ? 'lite' : 'full'] : v;
+      final list = v is Map ? v[url == KmEndpoints.remoteLite ? 'lite' : 'full'] : v;
       return list is List ? list : const [];
     } catch (_) {
       return const [];

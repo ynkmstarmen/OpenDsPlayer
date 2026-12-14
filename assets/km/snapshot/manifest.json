@@ -1,1 +1,9 @@
-{"version":"placeholder","files":{}}
+{
+ "version": "github-20261214",
+ "files": {
+  "lite.sites.json": {
+   "sites": 106,
+   "source": "assets/km/github_sources.json"
+  }
+ }
+}

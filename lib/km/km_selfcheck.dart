@@ -119,10 +119,17 @@ class KmSelfCheck extends GetxService {
       await _ensureCards();
       _ensureLive();
 
+      if (KmEndpoints.manifest == null) {
+        // 没接订阅：不拉远程、不做版本检测，直接用内置 GitHub 源
+        _set('内置 GitHub 源', '精简 ${siteCount(KmCard.lite)} · 完整 ${siteCount(KmCard.full)}');
+        if (_cardOfActive() == KmCard.snapshot && siteCount(KmCard.lite) > 0) await _activate(KmCard.lite);
+        await probeActive();
+        return;
+      }
       _set('检查版本');
       final manifest = await _fetchManifest();
       if (manifest == null) {
-        _set('离线', KmEndpoints.manifest == null ? '未配置订阅，使用本地快照/缓存' : '版本检查超时，使用本地版本');
+        _set('离线', '版本检查超时，使用本地版本');
         if (siteCount(KmCard.lite) == 0) await _activate(KmCard.snapshot);
       } else {
         await _applyManifest(manifest);
@@ -144,7 +151,10 @@ class KmSelfCheck extends GetxService {
     await _sc.refreshProfile(snap.id);
     for (final c in [KmCard.lite, KmCard.full]) {
       final u = c.url;
-      if (u != null) _sc.kmEnsureProfile(u, c.label);
+      if (u == null) continue;
+      final p = _sc.kmEnsureProfile(u, c.label);
+      // 内置源也是打包资源：每次启动重读（APK 升级后自动换新）
+      if (u.startsWith(KmEndpoints.assetScheme)) await _sc.refreshProfile(p.id);
     }
     if (GStorage.site.get(_kInited) != true) {
       GStorage.site.put(_kInited, true);
@@ -291,7 +301,7 @@ class KmSelfCheck extends GetxService {
   Future<void> probeActive({bool allowFallback = true}) async {
     final sites = _cardSites();
     if (sites.isEmpty) {
-      _set('当前卡没有可用源', _cardOfActive() == KmCard.snapshot ? '快照是占位数据' : '');
+      _set('当前卡没有可用源');
       if (allowFallback && _cardOfActive() != null) await _fallbackToFull('当前卡为空');
       return;
     }
