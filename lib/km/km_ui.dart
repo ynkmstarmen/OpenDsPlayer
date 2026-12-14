@@ -80,6 +80,7 @@ class KmSettingsTile extends StatelessWidget {
 
 Future<void> showKmCardsSheet(BuildContext context) {
   final svc = KmSelfCheck.to;
+  svc.syncAutoPick();
   return showModalBottomSheet<void>(
     context: context,
     isScrollControlled: true,
@@ -113,6 +114,15 @@ Future<void> showKmCardsSheet(BuildContext context) {
                   Navigator.of(ctx).pop();
                 },
               ),
+            SwitchListTile(
+              secondary: const Icon(Icons.speed),
+              title: const Text('恢复自动选源'),
+              subtitle: Text(svc.autoPickOn.value
+                  ? '每次启动测速后自动用最快的源'
+                  : '已保留你手动选的源，打开后重新测速并自动选'),
+              value: svc.autoPickOn.value,
+              onChanged: svc.setAutoPick,
+            ),
             ListTile(
               leading: const Icon(Icons.extension_outlined),
               title: const Text('内置模块'),

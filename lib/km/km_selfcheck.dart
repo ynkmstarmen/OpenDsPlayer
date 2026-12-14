@@ -63,6 +63,7 @@ class KmSelfCheck extends GetxService {
   final running = false.obs;
   final activeCard = Rxn<KmCard>();
   final listInfo = ''.obs; // 当前卡的列表版本与来源（远程/缓存/内置）
+  final autoPickOn = true.obs; // 启动自动选最快源（手动换源后自动关）
 
   SiteController get _sc => SiteController.to;
 
@@ -260,6 +261,22 @@ class KmSelfCheck extends GetxService {
     return false;
   }
 
+  /// 读一次存储状态给 UI（不要在 build 里调，_userPicked 可能写存储）
+  void syncAutoPick() => autoPickOn.value = !_userPicked;
+
+  /// 开：清掉「用户手动选过」标记并重新自检；关：保留当前源，不再自动换
+  void setAutoPick(bool on) {
+    if (on) {
+      GStorage.site.delete(_kUserPicked);
+      GStorage.site.delete(_kAutoPicked);
+      autoPickOn.value = true;
+      if (!running.value) start();
+    } else {
+      GStorage.site.put(_kUserPicked, true);
+      autoPickOn.value = false;
+    }
+  }
+
   void _autoPick(T4Site s) {
     if (_userPicked) return;
     _sc.setCurrent(s);
@@ -336,6 +353,7 @@ class KmSelfCheck extends GetxService {
       if (_cardOfActive() == KmCard.full) await probeActive(allowFallback: false);
       return;
     }
+    syncAutoPick();
     _set(
       '自检完成',
       best == null
