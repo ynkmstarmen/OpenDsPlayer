@@ -1,0 +1,16 @@
+{
+ "version": 202612140844,
+ "updated": "2026-12-14T08:44:36+08:00",
+ "files": {
+  "lite.json": {
+   "sha256": "bac053494f851621a621eedd99ad77449b19fcefe15a05c68542f63f5a02df32",
+   "count": 10,
+   "bytes": 1944
+  },
+  "full.json": {
+   "sha256": "29c17ecbb8762e906f25e597dd197df74be93610e066a6092c0d850600f0a9a0",
+   "count": 96,
+   "bytes": 20563
+  }
+ }
+}
