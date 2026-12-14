@@ -69,4 +69,17 @@ void main() {
     final conv = KmConvert.normalizeSingle(lite, KmEndpoints.builtinLiteUrl).config['sites'] as List;
     expect(conv.every((s) => keys.contains((s as Map)['key'])), isTrue);
   });
+
+  test('endpoints：lite/full/manifest 各两个镜像（jsDelivr 主、raw 备），live 占位视为未配置', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    await KmEndpoints.load();
+    for (final g in ['manifest', 'lite', 'full']) {
+      final u = KmEndpoints.urls(g);
+      expect(u.length, 2);
+      expect(u.first, startsWith('https://cdn.jsdelivr.net/gh/ynkmstarmen/OpenDsPlayer@km-sources/'));
+      expect(u.last, startsWith('https://raw.githubusercontent.com/ynkmstarmen/OpenDsPlayer/km-sources/'));
+    }
+    expect(KmEndpoints.live, isNull);
+    expect(KmEndpoints.lite, KmEndpoints.builtinLiteUrl);
+  });
 }

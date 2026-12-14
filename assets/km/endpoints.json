@@ -1,7 +1,16 @@
 {
-  "_comment": "km fork 订阅入口占位。公开仓库只放 <TOKEN_URL>；真实地址只在私有构建或本地注入时替换本文件（APK 内路径 assets/flutter_assets/assets/km/endpoints.json）。",
-  "manifest": "<TOKEN_URL>",
-  "lite": "<TOKEN_URL>",
-  "full": "<TOKEN_URL>",
+  "_comment": "km fork 远程源列表入口：每项一个地址或地址数组，按顺序尝试，每个 3 秒超时。默认指向本仓库 km-sources 分支（jsDelivr 主、raw 备）。不是 http 开头或含 < 的值视为未配置。live 是 m3u 直播源，公开仓库只放占位。",
+  "manifest": [
+    "https://cdn.jsdelivr.net/gh/ynkmstarmen/OpenDsPlayer@km-sources/sources/manifest.json",
+    "https://raw.githubusercontent.com/ynkmstarmen/OpenDsPlayer/km-sources/sources/manifest.json"
+  ],
+  "lite": [
+    "https://cdn.jsdelivr.net/gh/ynkmstarmen/OpenDsPlayer@km-sources/sources/lite.json",
+    "https://raw.githubusercontent.com/ynkmstarmen/OpenDsPlayer/km-sources/sources/lite.json"
+  ],
+  "full": [
+    "https://cdn.jsdelivr.net/gh/ynkmstarmen/OpenDsPlayer@km-sources/sources/full.json",
+    "https://raw.githubusercontent.com/ynkmstarmen/OpenDsPlayer/km-sources/sources/full.json"
+  ],
   "live": "<TOKEN_URL>"
 }

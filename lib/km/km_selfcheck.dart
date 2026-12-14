@@ -1,14 +1,13 @@
-import 'dart:async' show TimeoutException, unawaited;
+import 'dart:async' show unawaited;
 
 import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:get/get.dart';
 
-import 'package:ds_player/http/init.dart' show T4Request;
-import 'package:ds_player/km/km_convert.dart';
 import 'package:ds_player/km/km_endpoints.dart';
 import 'package:ds_player/km/km_hooks.dart';
 import 'package:ds_player/km/km_modules.dart';
+import 'package:ds_player/km/km_sources.dart';
 import 'package:ds_player/models/t4/t4.dart';
 import 'package:ds_player/services/site/site_checker.dart';
 import 'package:ds_player/services/site/site_service.dart';
@@ -34,12 +33,15 @@ extension KmCardX on KmCard {
         KmCard.live => KmEndpoints.live,
         KmCard.snapshot => KmEndpoints.snapshotUrl,
       };
+
+  /// 对应的远程列表组（km-sources 的 lite.json / full.json）
+  String? get group => switch (this) { KmCard.lite => 'lite', KmCard.full => 'full', _ => null };
 }
 
 /// km fork 启动自检（GetxService，runApp 之后后台跑，不阻塞首页）。
 ///
-/// 1. 版本：拉 manifest（3s 超时）→ 按 sha256 只更新变了的卡；失败/超时保留本地，
-///    没有本地就用打包快照。
+/// 1. 列表：KmSources 拉 km-sources 的 manifest（镜像依次试，每个 3s），版本更新且 sha256
+///    校验通过才替换精简/完整卡；失败保留上次缓存，再不行用内置源。
 /// 2. 速度：复用 SiteChecker 的 quick 模式（只测首页），当前卡按缓存排序的前 20 个站
 ///    并发探测（手机 8 / 电视 4，单步 5s，慢阈值 2.5s），最快可用的设为当前源
 ///    （用户手动换过源就不动）。
@@ -49,7 +51,6 @@ extension KmCardX on KmCard {
 class KmSelfCheck extends GetxService {
   static KmSelfCheck get to => Get.find();
 
-  static const manifestTimeout = Duration(seconds: 3);
   static const probeTop = 20;
   static const probeStepTimeoutSec = 5;
   static const probeSlowMs = 2500;
@@ -61,7 +62,7 @@ class KmSelfCheck extends GetxService {
   final detail = ''.obs; // 结果/进度
   final running = false.obs;
   final activeCard = Rxn<KmCard>();
-  final manifestVersion = ''.obs;
+  final listInfo = ''.obs; // 当前卡的列表版本与来源（远程/缓存/内置）
 
   SiteController get _sc => SiteController.to;
 
@@ -71,7 +72,6 @@ class KmSelfCheck extends GetxService {
   static const _kAutoPicked = 'km:autoPickedKey';
   static const _kUserPicked = 'km:userPicked';
   static const _kAutoDisabled = 'km:autoDisabled';
-  static String _kSha(KmCard c) => 'km:sha:${c.name}';
 
   Map<String, dynamic> get _probeCache {
     final v = GStorage.site.get(_kProbe);
@@ -115,31 +115,37 @@ class KmSelfCheck extends GetxService {
       // 让首页先出第一帧
       await Future<void>.delayed(const Duration(milliseconds: 800));
       await KmEndpoints.load();
+      await KmSources.init();
       _set('准备四卡');
       await _ensureCards();
       _ensureLive();
 
-      if (KmEndpoints.manifest == null) {
-        // 没接订阅：不拉远程、不做版本检测，直接用内置 GitHub 源
+      _refreshListInfo();
+      if (KmEndpoints.urls('manifest').isEmpty) {
         _set('内置 GitHub 源', '精简 ${siteCount(KmCard.lite)} · 完整 ${siteCount(KmCard.full)}');
-        if (_cardOfActive() == KmCard.snapshot && siteCount(KmCard.lite) > 0) await _activate(KmCard.lite);
-        await probeActive();
-        return;
-      }
-      _set('检查版本');
-      final manifest = await _fetchManifest();
-      if (manifest == null) {
-        _set('离线', '版本检查超时，使用本地版本');
-        if (siteCount(KmCard.lite) == 0) await _activate(KmCard.snapshot);
       } else {
-        await _applyManifest(manifest);
+        _set('检查列表');
+        final done = await KmSources.update();
+        if (done == null) {
+          _set('离线', '列表检查失败，用${KmSources.sourceOf('lite')}列表');
+        } else {
+          for (final c in [KmCard.lite, KmCard.full]) {
+            final p = profileOf(c);
+            if (p != null && done.contains(c.group)) await _sc.refreshProfile(p.id);
+          }
+          _set(done.isEmpty ? '列表已是最新' : '列表已更新',
+              '精简 ${siteCount(KmCard.lite)} · 完整 ${siteCount(KmCard.full)}');
+        }
       }
+      // 还在快照上（首启或之前离线）且精简卡已就绪 → 无感切到精简卡
+      if (_cardOfActive() == KmCard.snapshot && siteCount(KmCard.lite) > 0) await _activate(KmCard.lite);
       await probeActive();
     } catch (e, s) {
       _set('自检出错', '$e');
       debugPrint('[km] selfcheck error: $e\n$s');
     } finally {
       activeCard.value = _cardOfActive();
+      _refreshListInfo();
       running.value = false;
     }
   }
@@ -175,54 +181,15 @@ class KmSelfCheck extends GetxService {
     if (LiveProfiles.activeUrl.isEmpty) LiveProfiles.activate(u);
   }
 
-  Future<Map<String, dynamic>?> _fetchManifest() async {
-    final u = KmEndpoints.manifest;
-    if (u == null) return null;
-    try {
-      final m = KmConvert.decode(await T4Request.get(u).timeout(manifestTimeout));
-      return (m != null && m['version'] != null) ? m : null;
-    } on TimeoutException {
-      return null;
-    } catch (_) {
-      return null;
-    }
-  }
-
-  /// 按 manifest.files[*].sha256 只更新变了的卡。
-  /// shortcut: sha256 只当「是否变化」的标记，没对下载内容做校验（上游 T4Request 返回的
-  /// 是解码后的对象而不是原始字节）；要严格校验需改成按字节拉取。
-  Future<void> _applyManifest(Map<String, dynamic> m) async {
-    final ver = m['version'].toString();
-    final prev = manifestVersion.value.isEmpty ? (GStorage.site.get('km:manifestVersion')?.toString() ?? '') : manifestVersion.value;
-    manifestVersion.value = ver;
-    final files = m['files'] is Map ? m['files'] as Map : const {};
-    String? shaOf(String f) => files[f] is Map ? (files[f] as Map)['sha256']?.toString() : null;
-
-    final liteSha = shaOf('lite.json');
-    final lite = profileOf(KmCard.lite);
-    if (lite != null && (siteCount(KmCard.lite) == 0 || liteSha != GStorage.site.get(_kSha(KmCard.lite)))) {
-      _set('更新精简卡', prev.isEmpty || prev == ver ? ver : '$prev → $ver');
-      final ok = await _sc.refreshProfile(lite.id, timeout: const Duration(seconds: 10));
-      if (ok && liteSha != null) GStorage.site.put(_kSha(KmCard.lite), liteSha);
-      if (!ok) _set('精简卡拉取失败', '保留旧版');
-    }
-    GStorage.site.put('km:manifestVersion', ver);
-    // 还在快照上（首启或之前离线）且 lite 已就绪 → 无感切到精简卡
-    if (_cardOfActive() == KmCard.snapshot && siteCount(KmCard.lite) > 0) {
-      await _activate(KmCard.lite);
-    }
-    if (_cardOfActive() == KmCard.lite && siteCount(KmCard.lite) == 0) {
-      await _fallbackToFull('精简卡拉不下来');
-    }
-    // 完整卡只在已展开过且版本变了时后台更新（105 仓，平时用缓存）
-    final fullSha = shaOf('full.json');
-    final full = profileOf(KmCard.full);
-    if (full != null && siteCount(KmCard.full) > 0 && fullSha != GStorage.site.get(_kSha(KmCard.full))) {
-      unawaited(_sc.refreshProfile(full.id).then((ok) {
-        if (ok && fullSha != null) GStorage.site.put(_kSha(KmCard.full), fullSha);
-      }));
-    }
-    _set('版本 $ver', prev.isNotEmpty && prev != ver ? '已从 $prev 更新' : '已是最新');
+  /// 状态条：当前卡的列表版本与来源
+  void _refreshListInfo() {
+    final c = _cardOfActive();
+    final g = c?.group;
+    listInfo.value = c == KmCard.snapshot
+        ? '快照 · 内置'
+        : g == null
+            ? ''
+            : '列表 ${KmSources.versionOf(g)} · ${KmSources.sourceOf(g)}';
   }
 
   Future<void> _activate(KmCard c) async {
@@ -230,6 +197,7 @@ class KmSelfCheck extends GetxService {
     if (p == null) return;
     await _sc.activateProfile(p.id);
     activeCard.value = c;
+    _refreshListInfo();
   }
 
   /// 四卡面板手动切卡（直播卡单独处理）

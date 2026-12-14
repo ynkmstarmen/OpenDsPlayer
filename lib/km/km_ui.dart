@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 
 import 'package:ds_player/km/km_modules.dart';
 import 'package:ds_player/km/km_selfcheck.dart';
+import 'package:ds_player/km/km_sources.dart';
 import 'package:ds_player/pages/common/focus/ds_focus_box.dart';
 
 /// 首页顶部自检状态条：触屏点按 / 遥控确定键都打开四卡面板
@@ -17,6 +18,7 @@ class KmStatusBar extends StatelessWidget {
       final p = svc.phase.value;
       if (p.isEmpty) return const SizedBox.shrink();
       final d = svc.detail.value;
+      final text = [svc.listInfo.value, p, d].where((e) => e.isNotEmpty).join(' · ');
       final cs = Theme.of(context).colorScheme;
       return DsFocusBox(
         onActivate: () => showKmCardsSheet(context),
@@ -33,7 +35,7 @@ class KmStatusBar extends StatelessWidget {
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text(
-                    d.isEmpty ? p : '$p · $d',
+                    text,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant),
@@ -90,7 +92,7 @@ Future<void> showKmCardsSheet(BuildContext context) {
             ListTile(
               title: const Text('四卡源与启动自检'),
               subtitle: Text('${svc.phase.value} ${svc.detail.value}'
-                  '${svc.manifestVersion.value.isEmpty ? '' : '\n订阅版本 ${svc.manifestVersion.value}'}'),
+                  '${svc.listInfo.value.isEmpty ? '' : '\n${svc.listInfo.value}'}'),
             ),
             // 直播卡没配源就不显示（不内置直播源）
             for (final c in KmCard.values)
@@ -105,7 +107,7 @@ Future<void> showKmCardsSheet(BuildContext context) {
                     : c == KmCard.live
                         ? 'm3u 直播源'
                         : '站点 ${svc.siteCount(c)} · 已跳过 ${svc.jarSkipped(c)} 个 jar 源'
-                            '${c.url!.startsWith('km-asset://') && c != KmCard.snapshot ? ' · 内置 GitHub 源' : ''}'),
+                            '${c.group == null ? '' : ' · 列表 ${KmSources.versionOf(c.group!)}（${KmSources.sourceOf(c.group!)}）'}'),
                 onTap: () {
                   svc.switchCard(c);
                   Navigator.of(ctx).pop();

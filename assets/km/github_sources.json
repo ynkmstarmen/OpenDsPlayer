@@ -1,5 +1,6 @@
 {
- "_comment": "km fork 内置 GitHub 公开源（只引用远程地址，不打包第三方文件）。来源：github-sources.json 测活通过条目；lite 并入精简卡，full 并入完整卡；key 由转换层重写。没有 TVBox 写法的 ds（drpyS 服务端）条目未收录。",
+ "_comment": "km fork 内置 GitHub 公开源（只引用远程地址，不打包第三方文件）。来源：github-sources.json 测活通过条目；远程 km-sources 列表拉不到且没有缓存时，lite 做精简卡、full 做完整卡；version 是这份数据的版本，远程版本更大才替换；key 由转换层重写。没有 TVBox 写法的 ds（drpyS 服务端）条目未收录。",
+ "version": 202612140000,
  "lite": [
   {
    "key": "金鹰资源",
