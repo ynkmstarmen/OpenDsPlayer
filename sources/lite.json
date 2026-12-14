@@ -19,10 +19,10 @@
    "filterable": 0
   },
   {
-   "key": "无尽采集2",
-   "name": "无尽采集2",
+   "key": "无尽资源",
+   "name": "无尽资源",
    "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod",
+   "api": "https://api.wujinapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -49,7 +49,7 @@
    "key": "索尼资源",
    "name": "索尼资源",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "api": "https://suoniapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -64,19 +64,19 @@
    "filterable": 0
   },
   {
-   "key": "豪华资源",
-   "name": "豪华资源",
+   "key": "虎牙资源",
+   "name": "虎牙资源",
    "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
   },
   {
-   "key": "速播资源",
-   "name": "速播资源",
+   "key": "豪华资源",
+   "name": "豪华资源",
    "type": 1,
-   "api": "https://subocj.com/api.php/provide/vod",
+   "api": "https://hhzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
