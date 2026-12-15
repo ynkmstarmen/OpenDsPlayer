@@ -405,6 +405,15 @@
    "searchable": 1
   },
   {
+   "key": "1905电影网(jar)",
+   "name": "1905电影网(jar)",
+   "type": 3,
+   "api": "csp_Web1905@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/4KVM.py",
    "name": "4KVM(py)",
@@ -426,11 +435,105 @@
    "searchable": 1
   },
   {
+   "key": "66大片(jar)",
+   "name": "66大片(jar)",
+   "type": 3,
+   "api": "csp_MacWeb@https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
+   "ext": "{\"host\": \"https://www.66dpw.vip\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "88看球(jar)",
+   "name": "88看球(jar)",
+   "type": 3,
+   "api": "csp_Kanqiu@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar"
+  },
+  {
+   "key": "926影视(jar)",
+   "name": "926影视(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/7-698s/heads/main/yingshi/js/xbpq.jar",
+   "ext": {
+    "线路标题": "藤原",
+    "分类url": "https://www.926dy.com/{cateId}",
+    "分类": "电影$type/1.html#电视剧$type/2.html#动漫$type/4.html#综艺$type/3.html#短剧$type/34.html#"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "AppGet(cat)",
    "name": "AppGet(cat)",
    "type": 3,
    "api": "https://raw.githubusercontent.com/tushen6/Tomorrow/master/JS/AppGet.js",
    "searchable": 1
+  },
+  {
+   "key": "EmoFun(jar)",
+   "name": "EmoFun(jar)",
+   "type": 3,
+   "api": "csp_AppYsV2@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/12-427s/box/tm/sites/%E7%A0%81%E4%B8%8A%F0%9F%91%93%E9%A6%99/XYQ.jar",
+   "ext": "http://one3.emofun.top/mogai_api.php/v1.vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "Ikanbot(jar)",
+   "name": "Ikanbot(jar)",
+   "type": 3,
+   "api": "csp_Ikanbot@https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
+   "ext": "https://www2.ikanbot.com",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "KKKK动漫(jar)",
+   "name": "KKKK动漫(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/7-698s/heads/main/yingshi/js/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://cn.agekkkk.com/",
+    "数组": "lazyload\"&&</a>",
+    "标题": "title=\"&&\"",
+    "图片": "data-original=\"&&\"",
+    "副标题": "bbFB text-right\"><b>&&</b>",
+    "链接": "href=\"&&\"",
+    "播放数组": "class=\"play-list-content\"&&</ul>",
+    "播放列表": "<a&&a>",
+    "播放链接": "href=\"&&\"",
+    "播放标题": ">&&</",
+    "线路数组": "href=\"\\#playlist&&</a>",
+    "线路标题": "EasyTV专线",
+    "跳转播放链接": "urlDecode(var player_*\"url\":\"&&\")",
+    "搜索url": "https://cn.agekkkk.com/search/{wd}----------{pg}---.html",
+    "搜索数组": "lazyload\"&&</a>",
+    "搜索标题": "title=\"&&\"",
+    "搜索图片": "data-original=\"&&\"",
+    "搜索副标题": "bbFB text-right\"><b>&&</b>",
+    "搜索链接": "href=\"&&\"",
+    "简介": "style=\"display: none;\">&&</span>",
+    "分类url": "https://cn.agekkkk.com/type/{cateId}-{catePg}.html",
+    "分类": "日韩漫$1#国产漫$2#动态漫$5#特摄片$4#欧美漫$3"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "TVB云播(jar)",
+   "name": "TVB云播(jar)",
+   "type": 3,
+   "api": "csp_HkTv@https://android.lushunming.qzz.io/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847",
+   "ext": "http://www.hktvyb.vip/",
+   "searchable": 0,
+   "filterable": 1
   },
   {
    "key": "bhzx(dr2)",
@@ -439,6 +542,16 @@
    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
    "ext": "https://raw.githubusercontent.com/guot55/yg/main/js/bhzx.js",
    "searchable": 1
+  },
+  {
+   "key": "cokemv(jar)",
+   "name": "cokemv(jar)",
+   "type": 3,
+   "api": "csp_XBiu@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/top98/jar/top98_1.jar",
+   "ext": "https://cokemv.me/vodshow/{cateId}--------{catePg}---.html",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
   },
   {
    "key": "kkys(hipy)",
@@ -477,6 +590,23 @@
    "searchable": 1
   },
   {
+   "key": "一碗(jar)",
+   "name": "一碗(jar)",
+   "type": 3,
+   "api": "csp_AppDrama2@https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+   "ext": {
+    "appName": "橘汁",
+    "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+    "dataKey": "OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=",
+    "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+    "pkg": "com.mxj.wylcjbxyx",
+    "host": "",
+    "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
+    "version": "3.0.2.4",
+    "decrypt": "1"
+   }
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/wxty.py",
    "name": "上海看看(py)",
@@ -484,11 +614,83 @@
    "searchable": 1
   },
   {
+   "key": "丫头(jar)",
+   "name": "丫头(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "http://tv.yy-fun.cc",
+    "dataKey": "qkxnwkfjwpcnwycl",
+    "dataIv": "qkxnwkfjwpcnwycl",
+    "deviceId": "",
+    "version": ""
+   },
+   "quickSearch": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/yysub.py",
    "name": "人人(py)",
    "key": "人人(py)",
    "searchable": 1
+  },
+  {
+   "key": "仓鼠(jar)",
+   "name": "仓鼠(jar)",
+   "type": 3,
+   "api": "csp_AppQi@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "site": "https://ceshi307386.oss-cn-beijing.aliyuncs.com/ceshi421.txt",
+    "dataKey": "da61247f5b662597",
+    "dataIv": "da61247f5b662597",
+    "version": "120"
+   },
+   "quickSearch": 1
+  },
+  {
+   "key": "仓鼠影视(jar)",
+   "name": "仓鼠影视(jar)",
+   "type": 3,
+   "api": "csp_Getapp@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/24-230s/t01/spiders/j6cf1076eaf64.jar",
+   "ext": {
+    "host": "https://qjappcms.cs4k.top",
+    "api": "https://www.iyouhun.com/api.php/qijiappapi",
+    "datakey": "Z98KXaLtO2wC1Pte",
+    "dataiv": "Z98KXaLtO2wC1Pte",
+    "version": "120"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "优优(jar)",
+   "name": "优优(jar)",
+   "type": 3,
+   "api": "csp_Uvod@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/24-230s/t01/spiders/j6cf1076eaf64.jar",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "低端影视(jar)",
+   "name": "低端影视(jar)",
+   "type": 3,
+   "api": "csp_Ddrk@https://android.lushunming.qzz.io/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847",
+   "ext": " {\"site\":\"https://ddys.info/\"}",
+   "searchable": 1,
+   "filterable": 0
+  },
+  {
+   "key": "元咲动漫(jar)",
+   "name": "元咲动漫(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "http://cic.aicg.fun",
+    "dataKey": "2c4h36abd96se10u",
+    "dataIv": "2c4h36abd96se10u"
+   },
+   "quickSearch": 1
   },
   {
    "type": 3,
@@ -506,6 +708,50 @@
    "searchable": 1
   },
   {
+   "key": "六九美剧(jar)",
+   "name": "六九美剧(jar)",
+   "type": 3,
+   "api": "csp_AppYsV2@https://gh-proxy.com/https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/MaooXB2/XBiubiuLA4.jar",
+   "ext": "https://www.69mj.com/xgapp.php/v2/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "动漫巴士(jar)",
+   "name": "动漫巴士(jar)",
+   "type": 3,
+   "api": "csp_Dm84@https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+   "ext": "https://dm84.net"
+  },
+  {
+   "key": "南风短剧(jar)",
+   "name": "南风短剧(jar)",
+   "type": 3,
+   "api": "csp_Nfdj@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/24-230s/t01/spiders/j6cf1076eaf64.jar",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "厂长(jar)",
+   "name": "厂长(jar)",
+   "type": 3,
+   "api": "csp_NewCz@https://raw.githubusercontent.com/liu673cn/box/main/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
+   "ext": "https://www.czzy77.com/",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "厂长2(jar)",
+   "name": "厂长2(jar)",
+   "type": 3,
+   "api": "csp_Czsapp@https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+   "ext": "https://www.czzy55.com/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js",
@@ -514,11 +760,49 @@
    "searchable": 1
   },
   {
+   "key": "可达(jar)",
+   "name": "可达(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": {
+    "url": "https://ledayy.com",
+    "dataKey": "hjjp68c2okw12345",
+    "dataIv": "hjjp68c2okw12345",
+    "deviceId": "24bba8caeff7b3a63a486806bd7130fca",
+    "version": "102"
+   },
+   "quickSearch": 1
+  },
+  {
+   "key": "咕咕动漫(jar)",
+   "name": "咕咕动漫(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "https://www.gugu3.com",
+    "dataKey": "nKfZ8KX6JTNWRzTD",
+    "dataIv": "nKfZ8KX6JTNWRzTD",
+    "deviceId": "",
+    "version": ""
+   },
+   "quickSearch": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E5%93%87%E5%93%87APP.py",
    "name": "哇哇APP(py)",
    "key": "哇哇APP(py)",
    "searchable": 1
+  },
+  {
+   "key": "哔嘀影视(jar)",
+   "name": "哔嘀影视(jar)",
+   "type": 3,
+   "api": "csp_Bdys@https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b",
+   "ext": "https://www.yjys02.com",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
   {
    "type": 3,
@@ -542,6 +826,63 @@
    "searchable": 1
   },
   {
+   "key": "嘀嗒影视(jar)",
+   "name": "嘀嗒影视(jar)",
+   "type": 3,
+   "api": "csp_Dida@https://android.lushunming.qzz.io/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847",
+   "ext": {
+    "site": [
+     "https://www.didahd.xyz/"
+    ]
+   },
+   "searchable": 1
+  },
+  {
+   "key": "囧次元(jar)",
+   "name": "囧次元(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": {
+    "url": "http://jjjj.nilinili.org",
+    "dataKey": "672263e98f232a05",
+    "dataIv": "672263e98f232a05",
+    "deviceId": "",
+    "version": "1.7.0"
+   },
+   "quickSearch": 1
+  },
+  {
+   "key": "在线之家(jar)",
+   "name": "在线之家(jar)",
+   "type": 3,
+   "api": "csp_Zxzj@https://gh-proxy.com/https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/MaooXB2/XBiubiuLA4.jar",
+   "ext": "https://www.zxzjhd.com/",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "天堂APP(jar)",
+   "name": "天堂APP(jar)",
+   "type": 3,
+   "api": "csp_AppYsV2@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": "http://cmstt.lfytv.cn/api.php/app/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "天天(jar)",
+   "name": "天天(jar)",
+   "type": 3,
+   "api": "csp_AppRJ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": {
+    "url": "http://tt.ysdqjs.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E5%A4%AE%E5%A4%AE%5B%E5%AE%98%5D.js",
    "name": "央央[官](cat)",
@@ -556,11 +897,86 @@
    "searchable": 1
   },
   {
+   "key": "奇优(jar)",
+   "name": "奇优(jar)",
+   "type": 3,
+   "api": "csp_Qiyou@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar"
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E5%A5%87%E5%A5%87%5B%E5%AE%98%5D.js",
    "name": "奇奇[官](cat)",
    "key": "奇奇[官](cat)",
    "searchable": 1
+  },
+  {
+   "key": "奥特(jar)",
+   "name": "奥特(jar)",
+   "type": 3,
+   "api": "csp_Auete@https://raw.githubusercontent.com/liu673cn/box/main/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
+   "ext": "https://auete.pro/",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "小城(jar)",
+   "name": "小城(jar)",
+   "type": 3,
+   "api": "csp_AppYs@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": "http://v.cute6.cn/api.php/v1.vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "小猪(jar)",
+   "name": "小猪(jar)",
+   "type": 3,
+   "api": "csp_AppQi@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "",
+    "site": "https://tiantangyoulu.oss-cn-beijing.aliyuncs.com/tengxunyun.txt",
+    "dataKey": "seb5tq9mykp2w9ry",
+    "dataIv": "seb5tq9mykp2w9ry",
+    "deviceId": "",
+    "version": "",
+    "ua": "okhttp/3.10.0"
+   },
+   "quickSearch": 1
+  },
+  {
+   "key": "小苹果(jar)",
+   "name": "小苹果(jar)",
+   "type": 3,
+   "api": "csp_LiteApple@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "小鸭(jar)",
+   "name": "小鸭(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/jars/%E5%85%BB%E7%94%9F%E5%A0%82.jar",
+   "ext": {
+    "副标题": "欧歌专属",
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "分类url": "https://777tv.ai/;;!H"
+   }
+  },
+  {
+   "key": "幸福拾光(jar)",
+   "name": "幸福拾光(jar)",
+   "type": 3,
+   "api": "csp_HBPQ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "分类": "电影$chfilm#电视剧$chtvs#综艺$chvariety#动漫$chcg#",
+    "分类url": "https://www.cgong.com/{cateId}/{class}_{area}_{year}_gold_{catePg}.html",
+    "简介": "喜欢热闹还是喜欢安静\r\n       "
+   }
   },
   {
    "type": 3,
@@ -570,11 +986,44 @@
    "searchable": 1
   },
   {
+   "key": "异界动漫(jar)",
+   "name": "异界动漫(jar)",
+   "type": 3,
+   "api": "csp_Ysj@https://raw.githubusercontent.com/liu673cn/box/main/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "影视工厂(jar)",
+   "name": "影视工厂(jar)",
+   "type": 3,
+   "api": "csp_XBiu@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/top98/jar/top98_1.jar",
+   "ext": "https://www.ysgc.fun/vodtype/{cateId}-{catePg}.html",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "忍者(jar)",
+   "name": "忍者(jar)",
+   "type": 3,
+   "api": "csp_AppRZ@https://raw.githubusercontent.com/liu673cn/box/main/libs/jar/Panda.jar",
+   "ext": "http://rzys.xyz/"
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%87%92%E6%87%92%E8%A7%86%E9%A2%91.py",
    "name": "懒懒视频(py)",
    "key": "懒懒视频(py)",
    "searchable": 1
+  },
+  {
+   "key": "打工人电影(jar)",
+   "name": "打工人电影(jar)",
+   "type": 3,
+   "api": "csp_DaGongRen@https://android.lushunming.qzz.io/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847",
+   "searchable": 1,
+   "filterable": 1
   },
   {
    "key": "播客(dr2)",
@@ -583,6 +1032,18 @@
    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
    "ext": "https://raw.githubusercontent.com/guot55/yg/main/%E6%92%AD%E5%AE%A2.js",
    "searchable": 1
+  },
+  {
+   "key": "数字(jar)",
+   "name": "数字(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "http://app1-0-0.87333.cc",
+    "dataKey": "VwsHxkCViDXEExWa",
+    "dataIv": "VwsHxkCViDXEExWa"
+   },
+   "quickSearch": 1
   },
   {
    "type": 3,
@@ -597,6 +1058,20 @@
    "name": "新韩剧网(py)",
    "key": "新韩剧网(py)",
    "searchable": 1
+  },
+  {
+   "key": "晓晓(jar)",
+   "name": "晓晓(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": {
+    "url": "http://yss.ewo.asia",
+    "dataKey": "Z0qTnwyLAJCtuIkI",
+    "dataIv": "Z0qTnwyLAJCtuIkI",
+    "deviceId": "",
+    "version": ""
+   },
+   "quickSearch": 1
   },
   {
    "type": 3,
@@ -614,6 +1089,13 @@
    "searchable": 1
   },
   {
+   "key": "木耳(jar)",
+   "name": "木耳(jar)",
+   "type": 3,
+   "api": "csp_HBcms10@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/sv/xiaogege/spider.jar",
+   "ext": "https://json02.heimuer.xyz/api.php/provide/vod/"
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
    "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/jianyunys_com.js",
@@ -629,6 +1111,30 @@
    "searchable": 1
   },
   {
+   "key": "枫叶(jar)",
+   "name": "枫叶(jar)",
+   "type": 3,
+   "api": "csp_FengYe@https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
+   "ext": "https://www.vip1949.com/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "榴莲(jar)",
+   "name": "榴莲(jar)",
+   "type": 3,
+   "api": "csp_AppGet2@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": {
+    "url": "https://qjappcms.ll4k.xyz/",
+    "dataKey": "1yGA85sJ5STtE7uj",
+    "dataIv": "1yGA85sJ5STtE7uj",
+    "deviceId": "",
+    "version": "50000"
+   },
+   "quickSearch": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%AC%A3%E6%AC%A3%E5%BD%B1%E8%A7%86.py",
    "name": "欣欣影视(py)",
@@ -636,11 +1142,46 @@
    "searchable": 1
   },
   {
+   "key": "毛毛(jar)",
+   "name": "毛毛(jar)",
+   "type": 3,
+   "api": "csp_AppYsV2@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/24-230s/t01/spiders/j6cf1076eaf64.jar",
+   "ext": "http://ys.qtw.asia/lvdou_api.php/v1.vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%B2%B3%E9%A9%AC%E7%9F%AD%E5%89%A7.py",
    "name": "河马短剧(py)",
    "key": "河马短剧(py)",
    "searchable": 1
+  },
+  {
+   "key": "流映(jar)",
+   "name": "流映(jar)",
+   "type": 3,
+   "api": "csp_KanJu@https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
+   "ext": {
+    "site": "https://kanju.ai",
+    "playname": "ly"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "浪酷(jar)",
+   "name": "浪酷(jar)",
+   "type": 3,
+   "api": "csp_AppRJ@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "http://v.lkuys.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
   },
   {
    "type": 3,
@@ -658,6 +1199,19 @@
    "searchable": 1
   },
   {
+   "key": "火狐(jar)",
+   "name": "火狐(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "http://huohu.yihn.cc",
+    "dataKey": "huohushipingetap",
+    "dataIv": "huohushipingetap",
+    "version": "140"
+   },
+   "quickSearch": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%83%AD%E6%92%ADAPP.py",
    "name": "热播APP(py)",
@@ -670,6 +1224,30 @@
    "name": "爱瓜APP(py)",
    "key": "爱瓜APP(py)",
    "searchable": 1
+  },
+  {
+   "key": "爱看APP(jar)",
+   "name": "爱看APP(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/shiguang/svip/heads/main/svip.jar",
+   "ext": {
+    "url": "http://154.37.220.65",
+    "dataKey": "uI1TkPJC8B46AyN3",
+    "dataIv": "uI1TkPJC8B46AyN3",
+    "deviceId": "2112fc5eac600314ba95c4d65da9286b3",
+    "version": "120"
+   },
+   "quickSearch": 1
+  },
+  {
+   "key": "爱短剧(jar)",
+   "name": "爱短剧(jar)",
+   "type": 3,
+   "api": "csp_Duanju@http://xhztv.top/xhz/Yoursmile.jar",
+   "ext": "http://aiduanju.vip/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
   {
    "type": 3,
@@ -686,6 +1264,22 @@
    "searchable": 1
   },
   {
+   "key": "猴哥(jar)",
+   "name": "猴哥(jar)",
+   "type": 3,
+   "api": "csp_App3Q@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/deepseek/8815wmz/tvbox/9527.jar",
+   "ext": {
+    "host": "https://45.150.167.18:8000",
+    "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
+    "updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee",
+    "deviceBrand": "vivo",
+    "deviceModel": "V2309A",
+    "pkg": "com.damahou.tv",
+    "sk": "SK-woniu-thanks",
+    "ver": "1"
+   }
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%93%9C%E5%AD%90.py",
    "name": "瓜子(py)",
@@ -700,12 +1294,61 @@
    "searchable": 1
   },
   {
+   "key": "电影云集(jar)",
+   "name": "电影云集(jar)",
+   "type": 3,
+   "api": "csp_Dyyj@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/24-230s/t01/spiders/j6cf1076eaf64.jar",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
+   "key": "番茄(jar)",
+   "name": "番茄(jar)",
+   "type": 3,
+   "api": "csp_AppleCms@https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
+   "ext": "https://fanqe.cc",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "番薯动漫(jar)",
+   "name": "番薯动漫(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "https://new.app.bytegooty.com",
+    "dataKey": "N4yj7l7xKxHF4*gz",
+    "dataIv": "N4yj7l7xKxHF4*gz"
+   },
+   "quickSearch": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C%5B%E5%AE%98%5D.js",
    "name": "百忙无果[官](dr2)",
    "key": "百忙无果[官](dr2)",
    "searchable": 1
+  },
+  {
+   "key": "皮皮妖(jar)",
+   "name": "皮皮妖(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/159-41s/HTB/PG/jar/xbpq.jar",
+   "ext": {
+    "分类url": "https://www.pipiyao.cc/type/{cateId}.html"
+   }
+  },
+  {
+   "key": "益达(jar)",
+   "name": "益达(jar)",
+   "type": 3,
+   "api": "csp_AppYsV2@https://gh-proxy.com/https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/MaooXB2/XBiubiuLA4.jar",
+   "ext": "https://myd666.tv/lvdou_api.php/v1.vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
   {
    "type": 3,
@@ -723,6 +1366,45 @@
    "searchable": 1
   },
   {
+   "key": "真不卡(jar)",
+   "name": "真不卡(jar)",
+   "type": 3,
+   "api": "csp_XBiu@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/top98/jar/top98_1.jar",
+   "ext": "https://www.zbkk.net/vodshow/{cateId}--------{catePg}---.html",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "秒看(jar)",
+   "name": "秒看(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://xiuxiu-pro.meitudata.com/posters/5199d8f8bcbe3c6d6938ded33cb90596.png",
+   "ext": {
+    "site": "https://mk1080.top/get.txt",
+    "dataKey": "c60d88b2eep53za8",
+    "dataIv": "c60d88b2eep53za8",
+    "token": "06caee3952a4c97d1ad4c766c875a99d3fa83aa68f46188823600d59ebba4469",
+    "ua": "okhttp/3.10.0"
+   },
+   "quickSearch": 1
+  },
+  {
+   "key": "稀饭动漫(jar)",
+   "name": "稀饭动漫(jar)",
+   "type": 3,
+   "api": "csp_AnimeXifan@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/franksun/cks2026/ls125781003/tbapi1/raw/main/XS/spider.jar"
+  },
+  {
+   "key": "立播(jar)",
+   "name": "立播(jar)",
+   "type": 3,
+   "api": "csp_Libvio@https://android.lushunming.qzz.io/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847",
+   "ext": "{        \"site\": \"https://www.libvio.app\"      }",
+   "searchable": 1,
+   "filterable": 0
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%AB%AF%E6%9C%A8.py",
    "name": "端木(py)",
@@ -730,11 +1412,64 @@
    "searchable": 1
   },
   {
+   "key": "米饭动漫(jar)",
+   "name": "米饭动漫(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "https://get.mymifun.com",
+    "dataKey": "GETMIFUNGEIMIFUN",
+    "dataIv": "GETMIFUNGEIMIFUN"
+   },
+   "quickSearch": 1
+  },
+  {
+   "key": "紫金(jar)",
+   "name": "紫金(jar)",
+   "type": 3,
+   "api": "csp_AppGet@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "http://www.zjcvod.com",
+    "site": "",
+    "dataKey": "ab4e9a421675f14b",
+    "dataIv": "ab4e9a421675f14b",
+    "deviceId": "",
+    "version": "",
+    "ua": ""
+   },
+   "quickSearch": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7.py",
    "name": "红果漫剧(py)",
    "key": "红果漫剧(py)",
    "searchable": 1
+  },
+  {
+   "key": "红红短剧(jar)",
+   "name": "红红短剧(jar)",
+   "type": 3,
+   "api": "csp_HonHon@https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
+   "ext": {
+    "host": "https://honhon.wya6.com",
+    "quality": "1080p"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "老王(jar)",
+   "name": "老王(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/jars/%E5%85%BB%E7%94%9F%E5%A0%82.jar",
+   "ext": {
+    "副标题": "欧歌专属",
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "分类url": "https://www.laowang.co/;;!H"
+   }
   },
   {
    "key": "耐看(hipy)",
@@ -758,11 +1493,28 @@
    "searchable": 1
   },
   {
+   "key": "肥猫(jar)",
+   "name": "肥猫(jar)",
+   "type": 3,
+   "api": "csp_AppQi@https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+   "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69"
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/catvod/%E8%8D%90%E7%89%87.js",
    "name": "荐片(cat)",
    "key": "荐片(cat)",
    "searchable": 1
+  },
+  {
+   "key": "荐片(jar)",
+   "name": "荐片(jar)",
+   "type": 3,
+   "api": "csp_Jianpian@https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+   "ext": "http://api2.rinhome.com",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
   {
    "type": 3,
@@ -771,6 +1523,21 @@
    "name": "蓝光影库(dr2)",
    "key": "蓝光影库(dr2)",
    "searchable": 1
+  },
+  {
+   "key": "蓝鹰(jar)",
+   "name": "蓝鹰(jar)",
+   "type": 3,
+   "api": "csp_AppQi@https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/spider.jar",
+   "ext": {
+    "url": "",
+    "site": "https://lanyinghz.oss-cn-hangzhou.aliyuncs.com/lanyingxmy.txt",
+    "dataKey": "ca94b06ca359d80e",
+    "dataIv": "ca94b06ca359d80e",
+    "deviceId": "",
+    "version": "120"
+   },
+   "quickSearch": 1
   },
   {
    "type": 3,
@@ -788,6 +1555,33 @@
    "searchable": 1
   },
   {
+   "key": "视界(jar)",
+   "name": "视界(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/7-698s/heads/main/yingshi/js/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "主页url": "https://silidm.com/",
+    "数组": "class=\"module-item-cover\"&&</div>",
+    "标题": "title=\"&&\"",
+    "图片": "data-original=\"&&\"",
+    "链接": "href=\"&&\"",
+    "播放数组": "class=\"play-source-content&&</div>",
+    "播放列表": "<a&&a>",
+    "播放链接": "href=\"&&\"",
+    "播放标题": ">&&</",
+    "线路数组": "class=\"play-source-tab\"&&div>",
+    "线路标题": "EasyTV专线",
+    "跳转播放链接": "var player_*\"url\":\"&&\"",
+    "分类url": "https://silidm.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+    "分类": "电影$dianying#剧集$juji#动漫$dongman#综艺$zongyi"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/douban.py",
    "name": "豆瓣(py)",
@@ -801,6 +1595,16 @@
    "name": "豆瓣[官](dr2)",
    "key": "豆瓣[官](dr2)",
    "searchable": 1
+  },
+  {
+   "key": "起跑(jar)",
+   "name": "起跑(jar)",
+   "type": 3,
+   "api": "csp_AppYsV2@https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/%E5%88%86%E4%BA%AB%E8%80%850.zip;md5;3c35d19ada4925c45c0c0ea0b1fda9a7",
+   "ext": "https://qpcj.69mini.com/api.php/app/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
   {
    "type": 3,
@@ -818,6 +1622,57 @@
    "searchable": 1
   },
   {
+   "key": "金牌影视(jar)",
+   "name": "金牌影视(jar)",
+   "type": 3,
+   "api": "csp_Glod@https://raw.githubusercontent.com/chitue/dongliTV/main/jar/dongli-spider.jar",
+   "ext": "https://m.610pkea.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
+   "searchable": 1
+  },
+  {
+   "key": "鑫鑫(jar)",
+   "name": "鑫鑫(jar)",
+   "type": 3,
+   "api": "csp_AppYsV2@https://gh-proxy.com/https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/MaooXB2/XBiubiuLA4.jar",
+   "ext": "http://yingszj.xn--654a.cc/api.php/app/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "雪狐(jar)",
+   "name": "雪狐(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/xingfu/bbm/tgyg/jar/XBPQ.jar",
+   "ext": {
+    "首页": "0",
+    "分类": "电影$movie#电视剧$tv#综艺$variety#动漫$anime",
+    "二次截取": "col-3\">&&loadmore||&&",
+    "数组": "j:data||<a&&</a>",
+    "标题": "j:name||alt=\"&&\"",
+    "图片": "j:image||data-src=\"&&\"",
+    "链接": "href=\"&&\"||https://www.soushitv.com/tv/detail/id/✚j:id✚.html",
+    "副标题": "episode\">&&<||j:douban_score",
+    "影片地区": "ys-player-meta-chip\">&&<[含序号:2]",
+    "影片年代": "ys-player-meta-chip\">&&<",
+    "影片状态": "ys-player-meta-chip\">&&<[含序号:3]",
+    "导演": "导演</span>&&</div>",
+    "演员": "主演</span>&&</div>",
+    "分类url": "https://www.soushitv.com/{cateId}/list/year/{year}/page/{catePg}.html;;aAv✚",
+    "简介": "简介</span>&&</div>",
+    "线路标题": "雪狐在线",
+    "播放数组": "grid>&&</div>||id=\"mobile-player\"&&data-poster",
+    "播放列表": "<a&&/a>||data-url=&&",
+    "播放标题": ">&&<||全集",
+    "播放链接": "href=\"&&\"||\"&&\"",
+    "跳转播放链接": "data-url=\"&&\"",
+    "搜索模式": "1",
+    "搜索url": "/search/index?keyword={wd}&page={pg}"
+   },
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E9%9B%B6%E5%BA%A6.js",
@@ -832,6 +1687,30 @@
    "name": "青空次元(dr2)",
    "key": "青空次元(dr2)",
    "searchable": 1
+  },
+  {
+   "key": "首播影院(jar)",
+   "name": "首播影院(jar)",
+   "type": 3,
+   "api": "csp_XBPQ@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/auto/7-698s/heads/main/yingshi/js/xbpq.jar",
+   "ext": {
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "直接播放": "",
+    "数组": "class=\"link-hover\"&&</a>",
+    "标题": "title=\"&&\"",
+    "图片": "src=\"&&\"",
+    "副标题": "text-right\">&&<",
+    "链接": "href=\"&&\"",
+    "播放数组": "vlink_&&</ul>",
+    "播放列表": "<a&&a>",
+    "播放标题": ">&&<[不包含:夸克网盘]",
+    "播放链接": "href=\"&&\"",
+    "线路数组": "tab8&&</li>",
+    "线路标题": "</i>&&<",
+    "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$5#",
+    "分类url": "https://www.4f7lw7.cn/4f7lw7tp/{cateId}-{catePg}.html"
+   }
   },
   {
    "type": 3,
