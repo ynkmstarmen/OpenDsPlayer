@@ -411,22 +411,48 @@ def tvbox(sites):
     return {'spider': spider, 'sites': out, 'lives': []}
 
 
+KOREAN = 'tvbox/korean.json'   # 韩剧精简订阅：固定挑选，站点被剔除就跟着消失，不自动补
+KR_PICK = [  # (卡片条目 api, 该站韩剧分类 type_name)；2026-12-15 按韩剧条目数、更新时间、速度挑选
+    ('https://api.juliang.live/api/provide/vod', '韩剧'),
+    ('https://ikunzyapi.com/api.php/provide/vod/', '韩国剧'),
+    ('https://www.mdzyapi.com/api.php/provide/vod', '韩国剧'),
+    ('https://api.dyttcj.com/api.php/provide/vod', '韩国剧'),
+    ('https://bfzyapi.com/api.php/provide/vod', '韩国剧'),
+    ('http://ffzy.tv/api.php/provide/vod', '韩国剧'),
+    ('https://api.zuidapi.com/api.php/provide/vod', '韩剧'),
+    ('https://cj.lzcaiji.com/api.php/provide/vod', '韩国剧'),
+    ('csp_Zxzj@https://gh-proxy.com/https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/MaooXB2/XBiubiuLA4.jar', '韩剧'),
+]
+
+
+def korean(sites):
+    """韩剧订阅：按 KR_PICK 顺序取仍在库的站，改名“韩剧·”，categories 让 FongMi 只显示韩剧分类（名字对不上时它会显示全部分类）"""
+    by = {s['api']: s for s in sites}
+    d = tvbox([dict(by[a], name='韩剧·' + by[a]['name'].replace('(jar)', ''), categories=[c]) for a, c in KR_PICK if a in by])
+    order = [n for a, _ in KR_PICK if a in by for n in ['韩剧·' + by[a]['name'].replace('(jar)', '')]]
+    d['sites'].sort(key=lambda x: order.index(x['name']))   # tvbox() 把 jar 排前面，这里还原挑选顺序（首站是 FongMi 默认首页）
+    return d
+
+
 def write_outputs(lite_sites, full_sites, msg, push):
     """有变化才写 manifest、提交、推送；返回 (commit|None, version|None)"""
     prepare_repo()
     d = os.path.join(REPO_DIR, 'sources')
     files = {'lite.json': dump({'sites': lite_sites}), 'full.json': dump({'sites': full_sites})}
-    tv = dump(tvbox(lite_sites + full_sites)); tvp = os.path.join(REPO_DIR, TVBOX)
+    tvs = {TVBOX: dump(tvbox(lite_sites + full_sites)), KOREAN: dump(korean(lite_sites + full_sites))}
     same = lambda p, b: os.path.exists(p) and open(p, 'rb').read() == b
+    def write_tv():
+        for f, b in tvs.items():
+            p = os.path.join(REPO_DIR, f); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'wb').write(b)
     if all(same(os.path.join(d, f), b) for f, b in files.items()):
-        if same(tvp, tv): return None, None
+        if all(same(os.path.join(REPO_DIR, f), b) for f, b in tvs.items()): return None, None
         # 只有 tvbox 配置要补：单独提交，不动 manifest（APP 不会因此重下）
-        os.makedirs(os.path.dirname(tvp), exist_ok=True); open(tvp, 'wb').write(tv)
-        git('add', TVBOX); git('commit', '-q', '-m', 'tvbox: 重新生成 ' + TVBOX)
+        changed = [f for f, b in tvs.items() if not same(os.path.join(REPO_DIR, f), b)]
+        write_tv(); git('add', *tvs); git('commit', '-q', '-m', 'tvbox: 重新生成 ' + ' '.join(changed))
         sha = git('rev-parse', 'HEAD').stdout.strip()
         if push:
             git('push', 'origin', f'HEAD:refs/heads/{BRANCH}')
-            http(f'https://purge.jsdelivr.net/gh/{OWNER}/{REPO}@{BRANCH}/{TVBOX}', ua='curl/8', timeout=15)
+            for f in tvs: http(f'https://purge.jsdelivr.net/gh/{OWNER}/{REPO}@{BRANCH}/{f}', ua='curl/8', timeout=15)
         return sha, None
     ver = int(now().strftime('%Y%m%d%H%M'))
     manifest = {'version': ver, 'updated': now().strftime('%Y-%m-%dT%H:%M:%S+08:00'),
@@ -435,12 +461,12 @@ def write_outputs(lite_sites, full_sites, msg, push):
     files['manifest.json'] = dump(manifest)
     for f, b in files.items(): open(os.path.join(d, f), 'wb').write(b)
     assert hashlib.sha256(open(os.path.join(d, 'lite.json'), 'rb').read()).hexdigest() == manifest['files']['lite.json']['sha256']
-    os.makedirs(os.path.dirname(tvp), exist_ok=True); open(tvp, 'wb').write(tv)   # 同一次提交里一起更新
-    git('add', 'sources', TVBOX); git('commit', '-q', '-m', msg)
+    write_tv()   # 同一次提交里一起更新
+    git('add', 'sources', *tvs); git('commit', '-q', '-m', msg)
     sha = git('rev-parse', 'HEAD').stdout.strip()
     if push:
         git('push', 'origin', f'HEAD:refs/heads/{BRANCH}')
-        for f in [f'sources/{f}' for f in files] + [TVBOX]:   # jsDelivr 分支缓存最长 12 小时，推完主动清
+        for f in [f'sources/{f}' for f in files] + list(tvs):   # jsDelivr 分支缓存最长 12 小时，推完主动清
             http(f'https://purge.jsdelivr.net/gh/{OWNER}/{REPO}@{BRANCH}/{f}', ua='curl/8', timeout=15)
     return sha, ver
 

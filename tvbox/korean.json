@@ -1,0 +1,114 @@
+{
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/MaooXB2/XBiubiuLA4.jar",
+ "sites": [
+  {
+   "key": "巨量资源",
+   "name": "韩剧·巨量资源",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩剧"
+   ]
+  },
+  {
+   "key": "爱坤",
+   "name": "韩剧·爱坤",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩国剧"
+   ]
+  },
+  {
+   "key": "魔都资源",
+   "name": "韩剧·魔都资源",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩国剧"
+   ]
+  },
+  {
+   "key": "天堂资源",
+   "name": "韩剧·天堂资源",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩国剧"
+   ]
+  },
+  {
+   "key": "暴风资源",
+   "name": "韩剧·暴风资源",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩国剧"
+   ]
+  },
+  {
+   "key": "影视非凡直连",
+   "name": "韩剧·影视非凡[直连]",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩国剧"
+   ]
+  },
+  {
+   "key": "最大资源",
+   "name": "韩剧·最大资源",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩剧"
+   ]
+  },
+  {
+   "key": "量子资源",
+   "name": "韩剧·量子资源",
+   "type": 1,
+   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "韩国剧"
+   ]
+  },
+  {
+   "key": "在线之家(jar)",
+   "name": "韩剧·在线之家",
+   "type": 3,
+   "api": "csp_Zxzj",
+   "ext": "https://www.zxzjhd.com/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "categories": [
+    "韩剧"
+   ]
+  }
+ ],
+ "lives": []
+}
