@@ -22,11 +22,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     68,
-     59,
-     72
+     113,
+     110,
+     80
     ],
     "err": null,
     "host": null,
@@ -55,11 +55,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     163,
-     93,
-     97
+     120,
+     105,
+     112
     ],
     "err": null,
     "host": null,
@@ -91,11 +91,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     84,
-     57,
-     54
+     143,
+     90,
+     97
     ],
     "err": null,
     "host": null,
@@ -127,11 +127,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     105,
-     72,
-     55
+     131,
+     97,
+     107
     ],
     "err": null,
     "host": null,
@@ -159,11 +159,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     110,
-     98,
-     112
+     730,
+     114,
+     123
     ],
     "err": null,
     "host": null,
@@ -192,11 +192,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     118,
-     69,
-     55
+     137,
+     111,
+     76
     ],
     "err": null,
     "host": null,
@@ -225,11 +225,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     87,
-     90,
-     59
+     249,
+     177,
+     182
     ],
     "err": null,
     "host": null,
@@ -259,11 +259,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     217,
-     70,
-     89
+     274,
+     114,
+     79
     ],
     "err": null,
     "host": null,
@@ -292,11 +292,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     270,
-     243,
-     228
+     285,
+     298,
+     227
     ],
     "err": null,
     "host": null,
@@ -326,11 +326,11 @@
    "seed_tier": "lite",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     371,
-     139,
-     143
+     1057,
+     557,
+     234
     ],
     "err": null,
     "host": null,
@@ -356,9 +356,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     237
+     305
     ],
     "err": null,
     "host": "https://www.youku.com",
@@ -384,9 +384,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     148
+     208
     ],
     "err": null,
     "host": "https://www.bilibili.com",
@@ -412,9 +412,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     170
+     219
     ],
     "err": null,
     "host": "https://www.mgtv.com",
@@ -440,7 +440,7 @@
    "seed_tier": "full",
    "last": {
     "ok": null,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "err": "沙箱代理拦截，未判定"
    }
   },
@@ -463,9 +463,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     150
+     218
     ],
     "err": null,
     "host": "https://www.iqiyi.com",
@@ -491,9 +491,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     161
+     276
     ],
     "err": null,
     "host": "https://api.ztcgi.com",
@@ -519,9 +519,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     209
+     226
     ],
     "err": null,
     "host": "https://api.jkyai.top",
@@ -547,9 +547,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     158
+     221
     ],
     "err": null,
     "host": null,
@@ -575,9 +575,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     152
+     212
     ],
     "err": null,
     "host": null,
@@ -603,9 +603,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     167
+     189
     ],
     "err": null,
     "host": "https://www.haigui.tv",
@@ -631,9 +631,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     168
+     238
     ],
     "err": null,
     "host": "https://api.cntv.cn",
@@ -659,9 +659,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     157
+     243
     ],
     "err": null,
     "host": null,
@@ -687,9 +687,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     170
+     226
     ],
     "err": null,
     "host": "https://sysu.qdzsjtzsb.cc",
@@ -717,11 +717,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     270,
-     590,
-     495
+     371,
+     506,
+     563
     ],
     "err": null,
     "host": null,
@@ -751,11 +751,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     86,
-     42,
-     40
+     141,
+     65,
+     71
     ],
     "err": null,
     "host": null,
@@ -786,11 +786,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     108,
-     65,
-     69
+     97,
+     127,
+     103
     ],
     "err": null,
     "host": null,
@@ -818,11 +818,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     100,
-     88,
-     93
+     371,
+     85,
+     66
     ],
     "err": null,
     "host": null,
@@ -850,11 +850,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     588,
-     46,
-     56
+     574,
+     61,
+     65
     ],
     "err": null,
     "host": null,
@@ -883,11 +883,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     177,
-     76,
-     58
+     262,
+     124,
+     81
     ],
     "err": null,
     "host": null,
@@ -919,11 +919,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     188,
-     153,
-     127
+     216,
+     233,
+     222
     ],
     "err": null,
     "host": null,
@@ -951,11 +951,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     227,
-     183,
-     198
+     544,
+     248,
+     202
     ],
     "err": null,
     "host": null,
@@ -984,11 +984,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     183,
-     174,
-     172
+     223,
+     170,
+     166
     ],
     "err": null,
     "host": null,
@@ -1016,11 +1016,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     210,
-     236,
-     123
+     228,
+     175,
+     225
     ],
     "err": null,
     "host": null,
@@ -1048,11 +1048,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     193,
-     214,
-     132
+     184,
+     207,
+     203
     ],
     "err": null,
     "host": null,
@@ -1080,11 +1080,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     193,
-     239,
-     185
+     269,
+     180,
+     233
     ],
     "err": null,
     "host": null,
@@ -1113,11 +1113,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     139,
-     184,
-     168
+     262,
+     257,
+     162
     ],
     "err": null,
     "host": null,
@@ -1146,11 +1146,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     252,
-     159,
-     159
+     285,
+     219,
+     179
     ],
     "err": null,
     "host": null,
@@ -1178,11 +1178,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     298,
-     223,
-     204
+     270,
+     241,
+     272
     ],
     "err": null,
     "host": null,
@@ -1212,11 +1212,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     225,
-     167,
-     181
+     285,
+     213,
+     152
     ],
     "err": null,
     "host": null,
@@ -1244,11 +1244,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     254,
-     179,
-     186
+     322,
+     225,
+     264
     ],
     "err": null,
     "host": null,
@@ -1276,11 +1276,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     192,
-     220,
-     159
+     249,
+     224,
+     239
     ],
     "err": null,
     "host": null,
@@ -1308,11 +1308,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     406,
-     253,
-     178
+     300,
+     233,
+     216
     ],
     "err": null,
     "host": null,
@@ -1341,11 +1341,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     300,
-     196,
-     181
+     307,
+     226,
+     204
     ],
     "err": null,
     "host": null,
@@ -1373,11 +1373,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     912,
-     89,
-     99
+     624,
+     653,
+     319
     ],
     "err": null,
     "host": null,
@@ -1406,11 +1406,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     304,
-     301,
-     138
+     328,
+     325,
+     249
     ],
     "err": null,
     "host": null,
@@ -1442,11 +1442,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     205,
-     122,
-     134
+     321,
+     359,
+     148
     ],
     "err": null,
     "host": null,
@@ -1474,11 +1474,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     396,
-     352,
-     143
+     445,
+     176,
+     441
     ],
     "err": null,
     "host": null,
@@ -1506,11 +1506,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     355,
-     127,
-     319
+     346,
+     115,
+     330
     ],
     "err": null,
     "host": null,
@@ -1542,11 +1542,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     409,
-     59,
-     61
+     447,
+     75,
+     116
     ],
     "err": null,
     "host": null,
@@ -1574,11 +1574,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     428,
-     255,
-     279
+     467,
+     306,
+     268
     ],
     "err": null,
     "host": null,
@@ -1610,11 +1610,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     554,
-     584,
-     402
+     623,
+     430,
+     542
     ],
     "err": null,
     "host": null,
@@ -1642,11 +1642,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     607,
-     279,
-     304
+     928,
+     789,
+     477
     ],
     "err": null,
     "host": null,
@@ -1674,11 +1674,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     542,
-     579,
-     449
+     901,
+     517,
+     467
     ],
     "err": null,
     "host": null,
@@ -1706,11 +1706,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     114,
-     99,
-     93
+     130,
+     138,
+     543
     ],
     "err": null,
     "host": null,
@@ -1733,18 +1733,18 @@
     "WDXwang/maccms-source-checker"
    ],
    "added": "2026-12-14",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "seed_tier": "full",
    "last": {
-    "ok": true,
-    "week": "2026-W51",
+    "ok": false,
+    "week": "2026-W52",
     "ms": [
-     631,
-     640,
-     590
+     765,
+     707,
+     717
     ],
-    "err": null,
+    "err": "HTTP 500",
     "host": null,
     "host_status": null
    }
@@ -1771,11 +1771,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     718,
-     722,
-     722
+     658,
+     457,
+     653
     ],
     "err": null,
     "host": null,
@@ -1803,11 +1803,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     687,
-     110,
-     89
+     777,
+     131,
+     107
     ],
     "err": null,
     "host": null,
@@ -1830,18 +1830,18 @@
     "WDXwang/maccms-source-checker"
    ],
    "added": "2026-12-14",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "seed_tier": "full",
    "last": {
-    "ok": true,
-    "week": "2026-W51",
+    "ok": false,
+    "week": "2026-W52",
     "ms": [
-     907,
-     901,
-     944
+     619,
+     610,
+     555
     ],
-    "err": null,
+    "err": "HTTP 404",
     "host": null,
     "host_status": null
    }
@@ -1867,11 +1867,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     794,
-     748,
-     553
+     1182,
+     810,
+     770
     ],
     "err": null,
     "host": null,
@@ -1900,11 +1900,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     861,
-     638,
-     753
+     1050,
+     684,
+     727
     ],
     "err": null,
     "host": null,
@@ -1932,11 +1932,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     1222,
-     1174,
-     1317
+     1148,
+     1106,
+     1153
     ],
     "err": null,
     "host": null,
@@ -1967,11 +1967,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     1462,
-     148,
-     109
+     1948,
+     1338,
+     813
     ],
     "err": null,
     "host": null,
@@ -2001,11 +2001,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     1474,
-     1314,
-     697
+     1258,
+     663,
+     1421
     ],
     "err": null,
     "host": null,
@@ -2034,11 +2034,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     461,
-     775,
-     1352
+     2043,
+     1394,
+     1367
     ],
     "err": null,
     "host": null,
@@ -2067,11 +2067,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     1253,
-     1049,
-     1279
+     1209,
+     1272,
+     1136
     ],
     "err": null,
     "host": null,
@@ -2099,11 +2099,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     1182,
-     1462,
-     679
+     1368,
+     6269,
+     1579
     ],
     "err": null,
     "host": null,
@@ -2132,11 +2132,11 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     1627,
-     1500,
-     1626
+     1695,
+     1846,
+     1270
     ],
     "err": null,
     "host": null,
@@ -2163,9 +2163,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     163
+     267
     ],
     "err": null,
     "host": "https://www.kankanya.me",
@@ -2192,42 +2192,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     153
+     210
     ],
     "err": null,
     "host": "http://ldys.sq1005.top",
     "host_status": 403
-   }
-  },
-  "94a563632ec6": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
-    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E6%9C%A8%E5%85%AE%5B%E4%BC%98%5D.js",
-    "name": "木兮[优](dr2)",
-    "key": "木兮[优](dr2)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E6%9C%A8%E5%85%AE%5B%E4%BC%98%5D.js",
-   "origin": [
-    "woshishiq1/drpys"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     149
-    ],
-    "err": "目标站 <urlopen error timed out>",
-    "host": "https://film.symx.club",
-    "host_status": "<urlopen error timed out>"
    }
   },
   "dfe1ea75f0e7": {
@@ -2250,9 +2221,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     219
+     186
     ],
     "err": null,
     "host": "https://frodo.douban.com",
@@ -2279,9 +2250,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     190
+     216
     ],
     "err": null,
     "host": "https://www.aeete.com",
@@ -2308,42 +2279,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     280
+     219
     ],
     "err": null,
     "host": "https://tv.lxyy.club",
     "host_status": 200
-   }
-  },
-  "87713a6ac37a": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
-    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C%5B%E5%AE%98%5D.js",
-    "name": "百忙无果[官](dr2)",
-    "key": "百忙无果[官](dr2)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C%5B%E5%AE%98%5D.js",
-   "origin": [
-    "woshishiq1/drpys"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     181
-    ],
-    "err": "目标站 404",
-    "host": "https://pianku.api.%6d%67%74%76.com",
-    "host_status": 404
    }
   },
   "16da010d966b": {
@@ -2366,9 +2308,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     214
+     176
     ],
     "err": null,
     "host": "https://jisuzhuiju.com",
@@ -2395,9 +2337,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     235
+     251
     ],
     "err": null,
     "host": "https://www.sorani.net",
@@ -2424,7 +2366,7 @@
    "seed_tier": "full",
    "last": {
     "ok": null,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "err": "沙箱代理拦截，未判定"
    }
   },
@@ -2448,71 +2390,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     255
+     217
     ],
     "err": null,
     "host": "https://www.kanmovie.com",
     "host_status": 200
-   }
-  },
-  "578f9da3e4f8": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
-    "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/zhuiying3_cc.js",
-    "name": "追影(dr2)",
-    "key": "追影(dr2)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/zhuiying3_cc.js",
-   "origin": [
-    "guxia66898/tvbox-static"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     162
-    ],
-    "err": "目标站 Remote end closed connection without response",
-    "host": "https://zhuiying3.cc",
-    "host_status": "Remote end closed connection without response"
-   }
-  },
-  "845b0e00e0c8": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
-    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js",
-    "name": "可可影视[优](dr2)",
-    "key": "可可影视[优](dr2)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js",
-   "origin": [
-    "woshishiq1/drpys"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     158
-    ],
-    "err": "目标站 850",
-    "host": "https://www.keke1.app",
-    "host_status": 850
    }
   },
   "5c67cb4c149a": {
@@ -2534,9 +2418,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     157
+     184
     ],
     "err": null,
     "host": null,
@@ -2562,9 +2446,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     187
+     192
     ],
     "err": null,
     "host": null,
@@ -2590,9 +2474,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     184
+     185
     ],
     "err": null,
     "host": "https://api.w32z7vtd.com",
@@ -2618,9 +2502,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     183
+     194
     ],
     "err": null,
     "host": null,
@@ -2646,9 +2530,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     155
+     227
     ],
     "err": null,
     "host": null,
@@ -2674,9 +2558,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     154
+     201
     ],
     "err": null,
     "host": null,
@@ -2702,9 +2586,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     148
+     196
     ],
     "err": null,
     "host": null,
@@ -2730,9 +2614,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     159
+     208
     ],
     "err": null,
     "host": null,
@@ -2758,9 +2642,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     158
+     195
     ],
     "err": null,
     "host": null,
@@ -2786,41 +2670,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     250
+     191
     ],
     "err": null,
     "host": null,
     "host_status": null
-   }
-  },
-  "b854d1fe5656": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/4K%E5%BD%B1%E8%A7%86.py",
-    "name": "4K影视(py)",
-    "key": "4K影视(py)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/4K%E5%BD%B1%E8%A7%86.py",
-   "origin": [
-    "woshishiq1/drpys"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     140
-    ],
-    "err": "目标站 timed out",
-    "host": "http://110.42.110.226:9393",
-    "host_status": "timed out"
    }
   },
   "32616061c1c0": {
@@ -2842,9 +2698,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     221
+     197
     ],
     "err": null,
     "host": "https://tvapi211.magicetech.com",
@@ -2870,9 +2726,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     165
+     221
     ],
     "err": null,
     "host": null,
@@ -2898,41 +2754,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     223
+     255
     ],
     "err": null,
     "host": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv",
     "host_status": 403
-   }
-  },
-  "0c55a388dcc4": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%AC%A3%E6%AC%A3%E5%BD%B1%E8%A7%86.py",
-    "name": "欣欣影视(py)",
-    "key": "欣欣影视(py)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%AC%A3%E6%AC%A3%E5%BD%B1%E8%A7%86.py",
-   "origin": [
-    "woshishiq1/drpys"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     233
-    ],
-    "err": "目标站 404",
-    "host": "https://tvfun.centos.chat/app.json",
-    "host_status": 404
    }
   },
   "696dc441c63e": {
@@ -2954,9 +2782,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     176
+     244
     ],
     "err": null,
     "host": "https://www.dandanqi.cc",
@@ -2982,9 +2810,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     165
+     186
     ],
     "err": null,
     "host": null,
@@ -3010,9 +2838,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     154
+     203
     ],
     "err": null,
     "host": "https://m.yysub.cc",
@@ -3038,9 +2866,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     151
+     174
     ],
     "err": null,
     "host": null,
@@ -3066,41 +2894,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     174
+     180
     ],
     "err": null,
     "host": "https://www.4kvm.org",
     "host_status": 200
-   }
-  },
-  "67746bf03bc6": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7.py",
-    "name": "红果漫剧(py)",
-    "key": "红果漫剧(py)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7.py",
-   "origin": [
-    "woshishiq1/drpys"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     201
-    ],
-    "err": "目标站 404",
-    "host": "https://api5-normal-sinfonlineb.fqnovel.com",
-    "host_status": 404
    }
   },
   "20addd84ee5b": {
@@ -3122,41 +2922,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     187
+     190
     ],
     "err": null,
     "host": null,
     "host_status": null
-   }
-  },
-  "b7195bc61899": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%83%AD%E6%92%ADAPP.py",
-    "name": "热播APP(py)",
-    "key": "热播APP(py)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%83%AD%E6%92%ADAPP.py",
-   "origin": [
-    "woshishiq1/drpys"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     138
-    ],
-    "err": "目标站 502",
-    "host": "http://v.rbotv.cn",
-    "host_status": 502
    }
   },
   "8ff65e489ea4": {
@@ -3178,41 +2950,13 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     173
+     198
     ],
     "err": null,
     "host": null,
     "host_status": null
-   }
-  },
-  "4499b083645a": {
-   "site": {
-    "type": 3,
-    "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shortfilm.py",
-    "name": "聚合短剧(py)",
-    "key": "聚合短剧(py)",
-    "searchable": 1
-   },
-   "kind": "script",
-   "raw": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shortfilm.py",
-   "origin": [
-    "cluntop/tvbox"
-   ],
-   "added": "2026-12-14",
-   "fail_streak": 1,
-   "fail_week": "2026-W51",
-   "seed_tier": "full",
-   "last": {
-    "ok": false,
-    "week": "2026-W51",
-    "ms": [
-     187
-    ],
-    "err": "目标站 404",
-    "host": "https://zzzznnn.lkkwip.cn",
-    "host_status": 404
    }
   },
   "429092d73738": {
@@ -3234,9 +2978,9 @@
    "seed_tier": "full",
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     221
+     213
     ],
     "err": null,
     "host": null,
@@ -3262,9 +3006,9 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     52
+     190
     ],
     "err": null,
     "host": "http://wapi.kuwo.cn",
@@ -3286,17 +3030,17 @@
    ],
    "license": "NOASSERTION",
    "added": "2026-12-14",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "last": {
-    "ok": true,
-    "week": "2026-W51",
+    "ok": false,
+    "week": "2026-W52",
     "ms": [
-     55
+     270
     ],
-    "err": null,
+    "err": "目标站 The read operation timed out",
     "host": "https://dmku.hls.one/?ac=dm&url=",
-    "host_status": 200
+    "host_status": "The read operation timed out"
    }
   },
   "1cfb929b0a47": {
@@ -3318,9 +3062,9 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     48
+     268
     ],
     "err": null,
     "host": "http://item.xpgtv.com",
@@ -3346,9 +3090,9 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     54
+     215
     ],
     "err": null,
     "host": "https://www.mgtv.com",
@@ -3374,9 +3118,9 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     55
+     255
     ],
     "err": null,
     "host": "https://nkdvd.cc",
@@ -3402,9 +3146,9 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     54
+     246
     ],
     "err": null,
     "host": "https://www.kkys20.com",
@@ -3426,17 +3170,17 @@
    ],
    "license": "NOASSERTION",
    "added": "2026-12-14",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "last": {
-    "ok": true,
-    "week": "2026-W51",
+    "ok": false,
+    "week": "2026-W52",
     "ms": [
-     54
+     200
     ],
-    "err": null,
-    "host": "https://www.4kvms.org",
-    "host_status": 200
+    "err": "HTTP 404",
+    "host": null,
+    "host_status": null
    }
   },
   "b9a7eb6028bd": {
@@ -3459,9 +3203,9 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
+    "week": "2026-W52",
     "ms": [
-     80
+     191
     ],
     "err": null,
     "host": "https://getpodcast.xyz",
@@ -3488,8 +3232,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
-    "host": "https://meow.tg"
+    "week": "2026-W52",
+    "ms": [
+     185
+    ],
+    "err": null,
+    "host": "https://meow.tg",
+    "host_status": 200
    }
   },
   "e9c2a0b2ced0": {
@@ -3512,8 +3261,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
-    "host": "https://www.tuxiaobei.com"
+    "week": "2026-W52",
+    "ms": [
+     182
+    ],
+    "err": null,
+    "host": "https://www.tuxiaobei.com",
+    "host_status": 200
    }
   },
   "e76d99639bd0": {
@@ -3536,8 +3290,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51",
-    "host": "http://yumi.ghlyys.com"
+    "week": "2026-W52",
+    "ms": [
+     178
+    ],
+    "err": null,
+    "host": "http://yumi.ghlyys.com",
+    "host_status": 403
    }
   },
   "6fb9d7a35658": {
@@ -3564,7 +3323,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     220
+    ],
+    "err": null,
+    "host": "https://www.1905.com",
+    "host_status": 403
    }
   },
   "f12901e378c5": {
@@ -3591,7 +3356,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     414
+    ],
+    "err": null,
+    "host": "https://www.66dpw.vip",
+    "host_status": 200
    }
   },
   "f4538aa2056b": {
@@ -3615,7 +3386,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     429
+    ],
+    "err": null,
+    "host": "https://pic.imgdb.cn",
+    "host_status": 403
    }
   },
   "6be15af3e562": {
@@ -3647,7 +3424,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     485
+    ],
+    "err": null,
+    "host": "https://www.926dy.com",
+    "host_status": 403
    }
   },
   "5bc630be75db": {
@@ -3674,7 +3457,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     65
+    ],
+    "err": null,
+    "host": "http://one3.emofun.top",
+    "host_status": 403
    }
   },
   "7c0b9ab2cbbd": {
@@ -3701,7 +3490,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     482
+    ],
+    "err": null,
+    "host": "https://www2.ikanbot.com",
+    "host_status": 200
    }
   },
   "079d1429d900": {
@@ -3756,7 +3551,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     264
+    ],
+    "err": null,
+    "host": "https://cn.agekkkk.com",
+    "host_status": 200
    }
   },
   "e5fbf283eb2f": {
@@ -3782,7 +3583,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     85
+    ],
+    "err": null,
+    "host": "http://www.hktvyb.vip",
+    "host_status": 403
    }
   },
   "abef898ed1ab": {
@@ -3809,7 +3616,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     782
+    ],
+    "err": null,
+    "host": "https://cokemv.me",
+    "host_status": 200
    }
   },
   "24ab48f644c3": {
@@ -3844,7 +3657,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1154
+    ],
+    "err": null,
+    "host": "https://123-1349250429.cos.ap-shanghai.myqcloud.com",
+    "host_status": 403
    }
   },
   "72aaf2c83a32": {
@@ -3875,7 +3694,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     96
+    ],
+    "err": null,
+    "host": "http://tv.yy-fun.cc",
+    "host_status": 403
    }
   },
   "3d393afb6a4c": {
@@ -3905,7 +3730,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1041
+    ],
+    "err": null,
+    "host": "https://ceshi307386.oss-cn-beijing.aliyuncs.com",
+    "host_status": 403
    }
   },
   "1e1ac761d158": {
@@ -3939,7 +3770,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1245
+    ],
+    "err": null,
+    "host": "https://www.iyouhun.com",
+    "host_status": 200
    }
   },
   "25617b710f6c": {
@@ -3964,7 +3801,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     557
+    ],
+    "err": null,
+    "host": "https://www.uvod.tv",
+    "host_status": 200
    }
   },
   "f4d129db779c": {
@@ -3990,7 +3833,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     854
+    ],
+    "err": null,
+    "host": "https://ddys.info",
+    "host_status": 200
    }
   },
   "87856d0c963f": {
@@ -4019,7 +3868,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     656
+    ],
+    "err": null,
+    "host": "http://cic.aicg.fun",
+    "host_status": 200
    }
   },
   "e7924ced204a": {
@@ -4046,7 +3901,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     101
+    ],
+    "err": null,
+    "host": "https://www.69mj.com",
+    "host_status": 403
    }
   },
   "cd0d0194f48a": {
@@ -4071,7 +3932,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1288
+    ],
+    "err": null,
+    "host": "https://dm84.net",
+    "host_status": 200
    }
   },
   "e2bc3c2b5a51": {
@@ -4096,7 +3963,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     275
+    ],
+    "err": null,
+    "host": "http://www.nanf.cc",
+    "host_status": 403
    }
   },
   "8d7bdbbe718b": {
@@ -4122,7 +3995,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1207
+    ],
+    "err": null,
+    "host": "https://www.czzy77.com",
+    "host_status": 200
    }
   },
   "b0073fb3ab47": {
@@ -4149,7 +4028,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     766
+    ],
+    "err": null,
+    "host": "https://www.czzy55.com",
+    "host_status": 200
    }
   },
   "990fb61bd69d": {
@@ -4181,7 +4066,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     552
+    ],
+    "err": null,
+    "host": "https://ledayy.com",
+    "host_status": 200
    }
   },
   "ec6b1d9fbb77": {
@@ -4212,7 +4103,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     267
+    ],
+    "err": null,
+    "host": "https://www.gugu3.com",
+    "host_status": 200
    }
   },
   "de31d7ec0442": {
@@ -4239,7 +4136,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     245
+    ],
+    "err": null,
+    "host": "https://www.yjys02.com",
+    "host_status": 200
    }
   },
   "939d6dfbd23c": {
@@ -4268,7 +4171,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1337
+    ],
+    "err": null,
+    "host": "https://www.didahd.xyz",
+    "host_status": 200
    }
   },
   "0a807e238ec1": {
@@ -4299,7 +4208,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     182
+    ],
+    "err": null,
+    "host": "http://jjjj.nilinili.org",
+    "host_status": 403
    }
   },
   "73cb5c1e0d2b": {
@@ -4325,7 +4240,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     422
+    ],
+    "err": null,
+    "host": "https://www.zxzjhd.com",
+    "host_status": 200
    }
   },
   "f5f98c0d6b74": {
@@ -4352,7 +4273,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     53
+    ],
+    "err": null,
+    "host": "http://cmstt.lfytv.cn",
+    "host_status": 403
    }
   },
   "5b916124a41e": {
@@ -4381,7 +4308,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     104
+    ],
+    "err": null,
+    "host": "http://tt.ysdqjs.cn",
+    "host_status": 403
    }
   },
   "16027eeeb60a": {
@@ -4404,7 +4337,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     171
+    ],
+    "err": null,
+    "host": "http://www.qiyoudy2.com",
+    "host_status": 200
    }
   },
   "40c3278f7937": {
@@ -4426,11 +4365,17 @@
     "full:20:老刘备"
    ],
    "added": "2026-12-15",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "last": {
-    "ok": true,
-    "week": "2026-W51"
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     428
+    ],
+    "err": "目标站 <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>",
+    "host": "https://auete.pro",
+    "host_status": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
    }
   },
   "74570cedac55": {
@@ -4457,7 +4402,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     555
+    ],
+    "err": null,
+    "host": "http://v.cute6.cn",
+    "host_status": 200
    }
   },
   "7d75ddbc98d0": {
@@ -4490,7 +4441,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     963
+    ],
+    "err": null,
+    "host": "https://tiantangyoulu.oss-cn-beijing.aliyuncs.com",
+    "host_status": 403
    }
   },
   "50334b6a22ac": {
@@ -4517,7 +4474,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     101
+    ],
+    "err": null,
+    "host": "http://item.xpgtv.com",
+    "host_status": 200
    }
   },
   "232ab084a7ba": {
@@ -4546,7 +4509,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     116
+    ],
+    "err": null,
+    "host": "https://777tv.ai",
+    "host_status": 403
    }
   },
   "1556d814f4fe": {
@@ -4577,7 +4546,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1141
+    ],
+    "err": null,
+    "host": "https://www.cgong.com",
+    "host_status": 403
    }
   },
   "b48ee861fbae": {
@@ -4602,7 +4577,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     460
+    ],
+    "err": null,
+    "host": "https://www.dmmiku.com",
+    "host_status": 200
    }
   },
   "4eb5ac00f09e": {
@@ -4630,7 +4611,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     7547
+    ],
+    "err": null,
+    "host": "https://www.ysgc.fun",
+    "host_status": 200
    }
   },
   "eea52661e1b9": {
@@ -4650,11 +4637,17 @@
     "full:20:老刘备"
    ],
    "added": "2026-12-15",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "last": {
-    "ok": true,
-    "week": "2026-W51"
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     8017
+    ],
+    "err": "目标站 timed out",
+    "host": "http://rzys.xyz",
+    "host_status": "timed out"
    }
   },
   "8a05f97b360b": {
@@ -4675,11 +4668,17 @@
     "full:84:潞顺明 index"
    ],
    "added": "2026-12-15",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "last": {
-    "ok": true,
-    "week": "2026-W51"
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     326
+    ],
+    "err": "目标站 <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>",
+    "host": "https://dagongren1.com",
+    "host_status": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
    }
   },
   "206e9d022954": {
@@ -4708,7 +4707,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     183
+    ],
+    "err": null,
+    "host": "http://app1-0-0.87333.cc",
+    "host_status": 200
    }
   },
   "705d7eb5cb23": {
@@ -4739,7 +4744,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     24
+    ],
+    "err": null,
+    "host": "http://yss.ewo.asia",
+    "host_status": 403
    }
   },
   "03600b33fd3e": {
@@ -4764,7 +4775,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     166
+    ],
+    "err": null,
+    "host": "https://json02.heimuer.xyz",
+    "host_status": 403
    }
   },
   "9945640a697b": {
@@ -4791,7 +4808,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     131
+    ],
+    "err": null,
+    "host": "https://www.vip1949.com",
+    "host_status": 403
    }
   },
   "8a7efc6a0475": {
@@ -4823,7 +4846,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     200
+    ],
+    "err": null,
+    "host": "https://qjappcms.ll4k.xyz",
+    "host_status": 403
    }
   },
   "f06c4303a5c3": {
@@ -4850,7 +4879,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     230
+    ],
+    "err": null,
+    "host": "http://ys.qtw.asia",
+    "host_status": 403
    }
   },
   "c4ea5495bb06": {
@@ -4880,7 +4915,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     649
+    ],
+    "err": null,
+    "host": "https://kanju.ai",
+    "host_status": 403
    }
   },
   "c92e4ecccee2": {
@@ -4909,7 +4950,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     907
+    ],
+    "err": null,
+    "host": "http://v.lkuys.cn",
+    "host_status": 403
    }
   },
   "ccf4ba64a69f": {
@@ -4939,7 +4986,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     191
+    ],
+    "err": null,
+    "host": "http://huohu.yihn.cc",
+    "host_status": 200
    }
   },
   "84f959d2371b": {
@@ -4971,7 +5024,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     345
+    ],
+    "err": null,
+    "host": "http://154.37.220.65",
+    "host_status": 200
    }
   },
   "543906084150": {
@@ -4998,7 +5057,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     113
+    ],
+    "err": null,
+    "host": "http://aiduanju.vip",
+    "host_status": 403
    }
   },
   "479b103cc4ac": {
@@ -5028,11 +5093,17 @@
     "full:46:hebijunge 点播版"
    ],
    "added": "2026-12-15",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "last": {
-    "ok": true,
-    "week": "2026-W51"
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     124
+    ],
+    "err": "目标站 404",
+    "host": "https://45.150.167.18:8000",
+    "host_status": 404
    }
   },
   "f51f52fcb009": {
@@ -5057,7 +5128,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     179
+    ],
+    "err": null,
+    "host": "https://dyyjpro.com",
+    "host_status": 200
    }
   },
   "b3883c1a1044": {
@@ -5084,7 +5161,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     624
+    ],
+    "err": null,
+    "host": "https://fanqe.cc",
+    "host_status": 200
    }
   },
   "cc11ef7eedef": {
@@ -5113,7 +5196,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     769
+    ],
+    "err": null,
+    "host": "https://new.app.bytegooty.com",
+    "host_status": 200
    }
   },
   "aca25f158d87": {
@@ -5140,7 +5229,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     623
+    ],
+    "err": null,
+    "host": "https://www.pipiyao.cc",
+    "host_status": 200
    }
   },
   "24a0cc28d053": {
@@ -5167,7 +5262,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     2615
+    ],
+    "err": null,
+    "host": "https://myd666.tv",
+    "host_status": 200
    }
   },
   "a6357344bab2": {
@@ -5194,7 +5295,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     190
+    ],
+    "err": null,
+    "host": "https://www.zbkk.net",
+    "host_status": 200
    }
   },
   "74e03b649f54": {
@@ -5226,7 +5333,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1052
+    ],
+    "err": null,
+    "host": "https://mk1080.top",
+    "host_status": 200
    }
   },
   "7c09207a3a49": {
@@ -5250,7 +5363,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     711
+    ],
+    "err": null,
+    "host": "https://next.xifanacg.com",
+    "host_status": 200
    }
   },
   "cf330c75f563": {
@@ -5276,7 +5395,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     454
+    ],
+    "err": null,
+    "host": "https://www.libvio.app",
+    "host_status": 200
    }
   },
   "1bf7d65429a8": {
@@ -5305,7 +5430,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     363
+    ],
+    "err": null,
+    "host": "https://get.mymifun.com",
+    "host_status": 200
    }
   },
   "1dcc14e38509": {
@@ -5338,7 +5469,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     443
+    ],
+    "err": null,
+    "host": "http://www.zjcvod.com",
+    "host_status": 200
    }
   },
   "6c06e7203adc": {
@@ -5368,7 +5505,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     683
+    ],
+    "err": null,
+    "host": "https://honhon.wya6.com",
+    "host_status": 456
    }
   },
   "e9fb32ca68af": {
@@ -5397,7 +5540,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     359
+    ],
+    "err": null,
+    "host": "https://www.laowang.co",
+    "host_status": 200
    }
   },
   "9855d5897e39": {
@@ -5422,7 +5571,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1118
+    ],
+    "err": null,
+    "host": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com",
+    "host_status": 403
    }
   },
   "cfaf11e0eecb": {
@@ -5445,11 +5600,17 @@
     "full:4:单仓聚合"
    ],
    "added": "2026-12-15",
-   "fail_streak": 0,
-   "fail_week": null,
+   "fail_streak": 1,
+   "fail_week": "2026-W52",
    "last": {
-    "ok": true,
-    "week": "2026-W51"
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     8059
+    ],
+    "err": "目标站 timed out",
+    "host": "http://api2.rinhome.com",
+    "host_status": "timed out"
    }
   },
   "8f64476c90a5": {
@@ -5481,7 +5642,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1044
+    ],
+    "err": null,
+    "host": "https://lanyinghz.oss-cn-hangzhou.aliyuncs.com",
+    "host_status": 403
    }
   },
   "24c7afbc4590": {
@@ -5527,7 +5694,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     79
+    ],
+    "err": null,
+    "host": "https://silidm.com",
+    "host_status": 403
    }
   },
   "ef07a19a33b3": {
@@ -5554,7 +5727,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     910
+    ],
+    "err": null,
+    "host": "https://qpcj.69mini.com",
+    "host_status": 403
    }
   },
   "388fbeca3c91": {
@@ -5581,7 +5760,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1359
+    ],
+    "err": null,
+    "host": "https://m.hkybqufgh.com",
+    "host_status": 200
    }
   },
   "323ce0adc197": {
@@ -5608,7 +5793,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     107
+    ],
+    "err": null,
+    "host": "http://yingszj.xn--654a.cc",
+    "host_status": 403
    }
   },
   "3c1a91b99c25": {
@@ -5659,7 +5850,13 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1751
+    ],
+    "err": null,
+    "host": "https://www.soushitv.com",
+    "host_status": 200
    }
   },
   "de6f203c4a02": {
@@ -5701,7 +5898,241 @@
    "fail_week": null,
    "last": {
     "ok": true,
-    "week": "2026-W51"
+    "week": "2026-W52",
+    "ms": [
+     1352
+    ],
+    "err": null,
+    "host": "https://www.4f7lw7.cn",
+    "host_status": 403
+   }
+  },
+  "e058f0d08c06": {
+   "site": {
+    "key": "极速资源",
+    "name": "极速资源",
+    "type": 1,
+    "api": "https://jszyapi.com/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+   },
+   "kind": "cms",
+   "raw": null,
+   "origin": [
+    "WDXwang/maccms-source-checker"
+   ],
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null
+  },
+  "d146a6f70503": {
+   "site": {
+    "key": "巨量资源2",
+    "name": "巨量资源2",
+    "type": 1,
+    "api": "http://caiji.jjzyapi.com/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+   },
+   "kind": "cms",
+   "raw": null,
+   "origin": [
+    "WDXwang/maccms-source-checker"
+   ],
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null
+  },
+  "6d62f63442ea": {
+   "site": {
+    "key": "厂长二号",
+    "name": "厂长二号",
+    "type": 1,
+    "api": "https://api.changzhang.tv/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+   },
+   "kind": "cms",
+   "raw": null,
+   "origin": [
+    "WDXwang/maccms-source-checker"
+   ],
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null
+  },
+  "43cd599118c4": {
+   "site": {
+    "key": "DD资源",
+    "name": "DD资源",
+    "type": 1,
+    "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+   },
+   "kind": "cms",
+   "raw": null,
+   "origin": [
+    "WDXwang/maccms-source-checker"
+   ],
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null
+  },
+  "9572e6847e48": {
+   "site": {
+    "key": "HG资源",
+    "name": "HG资源",
+    "type": 1,
+    "api": "https://hong.hgyx.vip/api.php/provide/vod",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+   },
+   "kind": "cms",
+   "raw": null,
+   "origin": [
+    "WDXwang/maccms-source-checker"
+   ],
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null
+  },
+  "3b9d82dcb39c": {
+   "site": {
+    "key": "【9kg】杏吧资源",
+    "name": "【9kg】杏吧资源",
+    "type": 0,
+    "api": "https://xingba222.com/api.php/provide/vod/at/xml",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+   },
+   "kind": "cms",
+   "raw": null,
+   "origin": [
+    "gxnas/TvBox"
+   ],
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null
+  },
+  "65568f93dddc": {
+   "site": {
+    "key": "艾旦影视(聚)",
+    "name": "艾旦影视(聚)",
+    "type": 1,
+    "api": "https://lovedan.net/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0
+   },
+   "kind": "cms",
+   "raw": null,
+   "origin": [
+    "cnnbgo/tvbox"
+   ],
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null
+  },
+  "61e3b8b3081a": {
+   "site": {
+    "key": "18jtv(hipy)",
+    "name": "18jtv(hipy)",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/zzq1234567890/tvbox1/main/py/18jtv.py",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/zzq1234567890/tvbox1/main/py/18jtv.py",
+   "origin": [
+    "zzq1234567890/tvbox1"
+   ],
+   "license": "MIT",
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null,
+   "last": {
+    "ok": true,
+    "week": "2026-W52",
+    "host": "https://18j.tv"
+   }
+  },
+  "01a175bbc588": {
+   "site": {
+    "key": "jp(dr2)",
+    "name": "jp(dr2)",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+    "ext": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/jp.js",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/jp.js",
+   "origin": [
+    "liu673cn/box"
+   ],
+   "license": "NOASSERTION",
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null,
+   "last": {
+    "ok": true,
+    "week": "2026-W52",
+    "host": "http://api2.rinhome.com"
+   }
+  },
+  "a91a06e87840": {
+   "site": {
+    "key": "蜻蜓FM(dr2)",
+    "name": "蜻蜓FM(dr2)",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+    "ext": "https://raw.githubusercontent.com/guot55/yg/main/%E8%9C%BB%E8%9C%93FM.js",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/guot55/yg/main/%E8%9C%BB%E8%9C%93FM.js",
+   "origin": [
+    "guot55/yg"
+   ],
+   "license": "NOASSERTION",
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null,
+   "last": {
+    "ok": true,
+    "week": "2026-W52",
+    "host": "http://www.qingting.fm"
+   }
+  },
+  "8dca3a23103c": {
+   "site": {
+    "key": "BD影视(dr2)",
+    "name": "BD影视(dr2)",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+    "ext": "https://raw.githubusercontent.com/guot55/yg/main/h/BD%E5%BD%B1%E8%A7%86.js",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/guot55/yg/main/h/BD%E5%BD%B1%E8%A7%86.js",
+   "origin": [
+    "guot55/yg"
+   ],
+   "license": "NOASSERTION",
+   "added": "2026-12-21",
+   "fail_streak": 0,
+   "fail_week": null,
+   "last": {
+    "ok": true,
+    "week": "2026-W52",
+    "host": "https://bd360.xyz"
    }
   }
  },
@@ -5738,7 +6169,272 @@
    },
    "removed": "2026-12-14",
    "why": "命中成人过滤"
+  },
+  "94a563632ec6": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E6%9C%A8%E5%85%AE%5B%E4%BC%98%5D.js",
+    "name": "木兮[优](dr2)",
+    "key": "木兮[优](dr2)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E6%9C%A8%E5%85%AE%5B%E4%BC%98%5D.js",
+   "origin": [
+    "woshishiq1/drpys"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     192
+    ],
+    "err": "目标站 Remote end closed connection without response",
+    "host": "https://film.symx.club",
+    "host_status": "Remote end closed connection without response"
+   },
+   "removed": "2026-12-21"
+  },
+  "87713a6ac37a": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C%5B%E5%AE%98%5D.js",
+    "name": "百忙无果[官](dr2)",
+    "key": "百忙无果[官](dr2)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C%5B%E5%AE%98%5D.js",
+   "origin": [
+    "woshishiq1/drpys"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     200
+    ],
+    "err": "目标站 404",
+    "host": "https://pianku.api.%6d%67%74%76.com",
+    "host_status": 404
+   },
+   "removed": "2026-12-21"
+  },
+  "578f9da3e4f8": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+    "ext": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/zhuiying3_cc.js",
+    "name": "追影(dr2)",
+    "key": "追影(dr2)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/js/zhuiying3_cc.js",
+   "origin": [
+    "guxia66898/tvbox-static"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     200
+    ],
+    "err": "目标站 Remote end closed connection without response",
+    "host": "https://zhuiying3.cc",
+    "host_status": "Remote end closed connection without response"
+   },
+   "removed": "2026-12-21"
+  },
+  "845b0e00e0c8": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js",
+    "name": "可可影视[优](dr2)",
+    "key": "可可影视[优](dr2)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86%5B%E4%BC%98%5D.js",
+   "origin": [
+    "woshishiq1/drpys"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     183
+    ],
+    "err": "目标站 850",
+    "host": "https://www.keke1.app",
+    "host_status": 850
+   },
+   "removed": "2026-12-21"
+  },
+  "b854d1fe5656": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/4K%E5%BD%B1%E8%A7%86.py",
+    "name": "4K影视(py)",
+    "key": "4K影视(py)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/4K%E5%BD%B1%E8%A7%86.py",
+   "origin": [
+    "woshishiq1/drpys"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     287
+    ],
+    "err": "目标站 timed out",
+    "host": "http://110.42.110.226:9393",
+    "host_status": "timed out"
+   },
+   "removed": "2026-12-21"
+  },
+  "0c55a388dcc4": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%AC%A3%E6%AC%A3%E5%BD%B1%E8%A7%86.py",
+    "name": "欣欣影视(py)",
+    "key": "欣欣影视(py)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E6%AC%A3%E6%AC%A3%E5%BD%B1%E8%A7%86.py",
+   "origin": [
+    "woshishiq1/drpys"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     192
+    ],
+    "err": "目标站 404",
+    "host": "https://tvfun.centos.chat/app.json",
+    "host_status": 404
+   },
+   "removed": "2026-12-21"
+  },
+  "67746bf03bc6": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7.py",
+    "name": "红果漫剧(py)",
+    "key": "红果漫剧(py)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7.py",
+   "origin": [
+    "woshishiq1/drpys"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     211
+    ],
+    "err": "目标站 404",
+    "host": "https://api5-normal-sinfonlineb.fqnovel.com",
+    "host_status": 404
+   },
+   "removed": "2026-12-21"
+  },
+  "b7195bc61899": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%83%AD%E6%92%ADAPP.py",
+    "name": "热播APP(py)",
+    "key": "热播APP(py)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/py/%E7%83%AD%E6%92%ADAPP.py",
+   "origin": [
+    "woshishiq1/drpys"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     194
+    ],
+    "err": "目标站 502",
+    "host": "http://v.rbotv.cn",
+    "host_status": 502
+   },
+   "removed": "2026-12-21"
+  },
+  "4499b083645a": {
+   "site": {
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shortfilm.py",
+    "name": "聚合短剧(py)",
+    "key": "聚合短剧(py)",
+    "searchable": 1
+   },
+   "kind": "script",
+   "raw": "https://raw.githubusercontent.com/cluntop/tvbox/main/py/shortfilm.py",
+   "origin": [
+    "cluntop/tvbox"
+   ],
+   "added": "2026-12-14",
+   "fail_streak": 2,
+   "fail_week": "2026-W52",
+   "seed_tier": "full",
+   "last": {
+    "ok": false,
+    "week": "2026-W52",
+    "ms": [
+     426
+    ],
+    "err": "目标站 404",
+    "host": "https://zzzznnn.lkkwip.cn",
+    "host_status": 404
+   },
+   "removed": "2026-12-21"
   }
  },
- "version": 202612140852
+ "version": 202612210406
 }
