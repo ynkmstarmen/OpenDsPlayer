@@ -19,6 +19,15 @@
    "filterable": 0
   },
   {
+   "key": "天堂采集",
+   "name": "天堂采集",
+   "type": 1,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
    "key": "无尽采集2",
    "name": "无尽采集2",
    "type": 1,
@@ -49,7 +58,7 @@
    "key": "索尼资源",
    "name": "索尼资源",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "api": "https://suoniapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -64,19 +73,10 @@
    "filterable": 0
   },
   {
-   "key": "虎牙资源",
-   "name": "虎牙资源",
+   "key": "速播资源",
+   "name": "速播资源",
    "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
-   "key": "豪华资源",
-   "name": "豪华资源",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "api": "https://subocj.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -85,7 +85,7 @@
    "key": "金鹰资源",
    "name": "金鹰资源",
    "type": 1,
-   "api": "http://jyzyapi.com/api.php/provide/vod",
+   "api": "https://jyzyapi.com/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0

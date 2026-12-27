@@ -127,15 +127,6 @@
    "filterable": 0
   },
   {
-   "key": "天堂采集",
-   "name": "天堂采集",
-   "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
    "key": "天涯资源",
    "name": "天涯资源",
    "type": 1,
@@ -271,15 +262,6 @@
    "filterable": 0
   },
   {
-   "key": "猫眼资源",
-   "name": "猫眼资源",
-   "type": 1,
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
    "key": "电影天堂资源",
    "name": "电影天堂资源",
    "type": 1,
@@ -319,7 +301,7 @@
    "key": "索尼资源",
    "name": "索尼资源",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod",
+   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -352,10 +334,19 @@
    "filterable": 0
   },
   {
-   "key": "速播资源",
-   "name": "速播资源",
+   "key": "虎牙资源",
+   "name": "虎牙资源",
    "type": 1,
-   "api": "https://subocj.com/api.php/provide/vod",
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "豪华资源",
+   "name": "豪华资源",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -382,7 +373,7 @@
    "key": "金鹰资源",
    "name": "金鹰资源",
    "type": 1,
-   "api": "https://jinyingzy.com/api.php/provide/vod",
+   "api": "http://jyzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -391,7 +382,7 @@
    "key": "金鹰资源",
    "name": "金鹰资源",
    "type": 1,
-   "api": "https://jyzyapi.com/provide/vod",
+   "api": "https://jinyingzy.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -451,15 +442,6 @@
    "filterable": 0
   },
   {
-   "key": "麒麟影音",
-   "name": "麒麟影音",
-   "type": 1,
-   "api": "https://www.qlys.cc/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
    "type": 3,
    "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
    "ext": "https://raw.githubusercontent.com/woshishiq1/drpys/main/spider/js_dr2/03%E5%BD%B1%E9%99%A2%5B%E4%BC%98%5D.js",
@@ -491,13 +473,6 @@
    "searchable": 1
   },
   {
-   "key": "4kvms(hipy)",
-   "name": "4kvms(hipy)",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/hy5528/tvbox/main/py/4kvms.py",
-   "searchable": 1
-  },
-  {
    "key": "66大片(jar)",
    "name": "66大片(jar)",
    "type": 3,
@@ -526,13 +501,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "AppGet(cat)",
-   "name": "AppGet(cat)",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/tushen6/Tomorrow/master/JS/AppGet.js",
-   "searchable": 1
   },
   {
    "key": "BD影视(dr2)",
@@ -659,6 +627,14 @@
    "name": "pyxpg(hipy)",
    "type": 3,
    "api": "https://raw.githubusercontent.com/alantang1977/pg/main/py/pyxpg.py",
+   "searchable": 1
+  },
+  {
+   "key": "sea(dr2)",
+   "name": "sea(dr2)",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/guxia66898/tvbox-static/main/lib/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/zhuxinfu88/tvlist/main/lib/sea.js",
    "searchable": 1
   },
   {
@@ -981,15 +957,6 @@
    "searchable": 1
   },
   {
-   "key": "奥特(jar)",
-   "name": "奥特(jar)",
-   "type": 3,
-   "api": "csp_Auete@https://raw.githubusercontent.com/liu673cn/box/main/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
-   "ext": "https://auete.pro/",
-   "searchable": 1,
-   "quickSearch": 1
-  },
-  {
    "key": "小城(jar)",
    "name": "小城(jar)",
    "type": 3,
@@ -1087,14 +1054,6 @@
    "name": "懒懒视频(py)",
    "key": "懒懒视频(py)",
    "searchable": 1
-  },
-  {
-   "key": "打工人电影(jar)",
-   "name": "打工人电影(jar)",
-   "type": 3,
-   "api": "csp_DaGongRen@https://android.lushunming.qzz.io/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847",
-   "searchable": 1,
-   "filterable": 1
   },
   {
    "key": "播客(dr2)",
@@ -1311,22 +1270,6 @@
    "name": "猎手APP(py)",
    "key": "猎手APP(py)",
    "searchable": 1
-  },
-  {
-   "key": "猴哥(jar)",
-   "name": "猴哥(jar)",
-   "type": 3,
-   "api": "csp_App3Q@https://raw.githubusercontent.com/hebijunge/tvbox-config/main/deps/deepseek/8815wmz/tvbox/9527.jar",
-   "ext": {
-    "host": "https://45.150.167.18:8000",
-    "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
-    "updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee",
-    "deviceBrand": "vivo",
-    "deviceModel": "V2309A",
-    "pkg": "com.damahou.tv",
-    "sk": "SK-woniu-thanks",
-    "ver": "1"
-   }
   },
   {
    "type": 3,
